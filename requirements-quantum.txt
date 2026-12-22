@@ -1,0 +1,22 @@
+# Phase 3 research benchmark (quantum vs classical stock selection).
+# Separate from the app: install into its own environment, never into .venv.
+# Qiskit 2.x and qiskit-aer publish Windows wheels for Python 3.10 to 3.13; this was built
+# and tested with Python 3.12.
+#   py -3.12 -m venv .venv-quantum
+#   .venv-quantum\Scripts\pip install -r requirements-quantum.txt
+#   .venv-quantum\Scripts\python -m pytest tools/test_qubo_portfolio.py tools/test_bench_quantum_selection.py -q
+
+qiskit==2.6.2
+qiskit-aer==0.18.2
+numpy==2.5.4
+scipy==1.18.1
+dwave-samplers==1.8.0
+dimod==0.12.23
+pytest==9.2.0
+
+# the benchmark rebuilds point-in-time scores with tools/backtest_sector_leaders.py
+nepali-datetime==1.0.8.5
+
+# optional hardware addendum (tools/hw_openquantum_qaoa.py): real QPUs via Open Quantum
+openquantum-sdk-qiskit==1.1.0
+openquantum-sdk==1.2.0

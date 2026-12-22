@@ -1,0 +1,30 @@
+{
+  "symbol": "SOPL",
+  "full_name": "Sopan Pharmaceuticals Limited",
+  "sector": "Manufacturing",
+  "snapshots": [
+    {
+      "reported_quarter": "2082-83-Q4",
+      "fiscal_year": "2082-83",
+      "quarter": 4,
+      "ltp_at_capture": 491.1,
+      "pe_ratio": 220.18,
+      "pb_ratio": 4.04,
+      "eps_ttm": 0.52,
+      "book_value": 121.41,
+      "roe": 0.43,
+      "roa": 0.33,
+      "graham_number": 37.69,
+      "shares_outstanding": 17160000.0,
+      "week52_high": 1120.0,
+      "week52_low": 304.1,
+      "captured_at": "2026-12-16",
+      "net_margin_ttm": 1.75,
+      "net_profit_ttm": 8928360.0,
+      "revenue_ttm": 511472510.0,
+      "sector": "Manufacturing",
+      "name": "Sopan Pharmaceuticals Limited",
+      "trade_turnover": null
+    }
+  ]
+}

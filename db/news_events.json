@@ -1,0 +1,33 @@
+{
+  "generated_at": "",
+  "stats": {
+    "total": 0,
+    "by_type": {
+      "market_roundup": 0,
+      "other": 0,
+      "book_closure": 0,
+      "dividend_proposed": 0,
+      "ipo_fpo": 0,
+      "business_update": 0,
+      "quarterly_result": 0,
+      "csr": 0,
+      "price_adjustment": 0,
+      "management_change": 0,
+      "right_share": 0,
+      "lock_in_expiry": 0,
+      "dividend_approved": 0,
+      "incident": 0,
+      "investment_or_expansion": 0,
+      "rating_change": 0,
+      "promoter_sale": 0,
+      "auction": 0
+    },
+    "non_roundup": 0,
+    "other": 0,
+    "other_share": 0.0,
+    "high_confidence": 0,
+    "bodies_fetched": 0,
+    "body_fetch_failures": 0
+  },
+  "events": []
+}

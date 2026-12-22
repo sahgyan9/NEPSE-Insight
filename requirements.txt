@@ -1,0 +1,22 @@
+# Portfolio Insight — Python backend dependencies
+# Install into the project's virtual environment:
+#   python -m venv .venv
+#   .venv\Scripts\pip install -r requirements.txt
+
+Flask==3.1.0
+beautifulsoup4==4.15.0
+lxml==6.1.1
+pdfplumber==0.11.10
+httpx==0.28.1
+
+# Nepali (Bikram Sambat) calendar: exact fiscal quarter-end dates for
+# tools/report_availability.py and the research backtest
+nepali-datetime==1.0.8.5
+
+# Chrome TLS impersonation — lets the NepseAlpha scrapers get past Cloudflare's
+# bot-check (plain httpx/requests get 403'd). The scrapers fall back to httpx
+# if this isn't installed, but installing it is strongly recommended.
+curl_cffi==0.15.0
+
+# Unofficial NEPSE API (installed from source)
+nepse @ git+https://github.com/basic-bgnr/NepseUnofficialApi.git

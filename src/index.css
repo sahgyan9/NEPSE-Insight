@@ -1,0 +1,379 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Design tokens. Light theme only.
+ * page #f8fafc, card #ffffff, border #e2e8f0, text #0f172a, muted text #64748b.
+ */
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Single accent: deep blue */
+    --primary: 224 76% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 40%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 70% 42%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 72% 27%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 28 90% 34%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 224 76% 40%;
+
+    --radius: 0.5rem;
+
+    --chart-positive: 142 72% 27%;
+    --chart-negative: 0 70% 42%;
+    --chart-1: 224 76% 40%;
+    --chart-2: 28 90% 44%;
+    --chart-3: 173 80% 28%;
+    --chart-4: 280 45% 45%;
+    --chart-5: 340 65% 45%;
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 224 76% 40%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 214 32% 91%;
+    --sidebar-ring: 224 76% 40%;
+
+    /* Portfolio semantics */
+    --profit: 142 72% 27%;
+    --loss: 0 70% 42%;
+    --hold: 28 90% 34%;
+    --buy: 224 76% 40%;
+    --sell: 0 70% 42%;
+
+    /* Chart colours (read by Recharts through hsl(var(--token))) */
+    --chart-grid: 214 32% 91%;
+    --chart-axis: 215 16% 40%;
+    --chart-text: 222 47% 11%;
+    --chart-accent: 226 71% 40%;
+    --chart-accent-soft: 222 86% 77%;
+    --chart-market: 215 16% 47%;
+    --chart-gain: 142 72% 29%;
+    --chart-loss: 0 70% 42%;
+    --chart-caution: 26 90% 37%;
+    --chart-cursor: 210 40% 96%;
+
+    /* Categorical sector palette (Okabe-Ito based) */
+    --sector-1: 209 91% 36%;
+    --sector-2: 29 100% 38%;
+    --sector-3: 172 100% 25%;
+    --sector-4: 310 40% 39%;
+    --sector-5: 49 100% 33%;
+    --sector-6: 199 68% 51%;
+    --sector-7: 341 55% 46%;
+    --sector-8: 215 14% 34%;
+    --sector-9: 80 61% 33%;
+    --sector-10: 258 47% 56%;
+    --sector-other: 215 16% 62%;
+
+    /* Status scale: excellent .. critical, unknown */
+    --status-1: 142 72% 29%;
+    --status-2: 80 70% 28%;
+    --status-3: 40 90% 32%;
+    --status-4: 21 90% 38%;
+    --status-5: 0 70% 42%;
+    --status-0: 215 16% 47%;
+
+    /* Correlation heat scale ends; the midpoint is the card colour */
+    --heat-hot: 8 80% 40%;
+    --heat-cold: 215 70% 38%;
+
+    --kbd-border: 214 32% 91%;
+    --overlay: 222 47% 11% / 0.5;
+    color-scheme: light;
+  }
+
+  /* Dark theme: the app's original emerald-black palette (deep green-black surfaces,
+     emerald primary, gold for caution). Flat surfaces, no glow. */
+  .dark {
+    --background: 160 20% 4%;
+    --foreground: 150 20% 95%;
+
+    --card: 160 15% 8%;
+    --card-foreground: 150 20% 95%;
+
+    --popover: 160 15% 8%;
+    --popover-foreground: 150 20% 95%;
+
+    --primary: 158 64% 52%;
+    --primary-foreground: 160 20% 4%;
+
+    --secondary: 160 15% 15%;
+    --secondary-foreground: 150 20% 95%;
+
+    --muted: 160 12% 12%;
+    --muted-foreground: 150 10% 60%;
+
+    --accent: 160 15% 15%;
+    --accent-foreground: 150 20% 95%;
+
+    --destructive: 0 72% 58%;
+    --destructive-foreground: 150 20% 95%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 160 20% 4%;
+
+    --warning: 45 93% 58%;
+    --warning-foreground: 160 20% 4%;
+
+    --border: 160 12% 18%;
+    --input: 160 12% 18%;
+    --ring: 158 64% 52%;
+
+    --chart-positive: 142 71% 45%;
+    --chart-negative: 0 72% 58%;
+    --chart-1: 158 64% 52%;
+    --chart-2: 45 93% 58%;
+    --chart-3: 200 70% 55%;
+    --chart-4: 280 60% 65%;
+    --chart-5: 340 65% 60%;
+
+    --sidebar-background: 160 15% 6%;
+    --sidebar-foreground: 150 20% 95%;
+    --sidebar-primary: 158 64% 52%;
+    --sidebar-primary-foreground: 160 20% 4%;
+    --sidebar-accent: 160 15% 12%;
+    --sidebar-accent-foreground: 150 20% 95%;
+    --sidebar-border: 160 12% 15%;
+    --sidebar-ring: 158 64% 52%;
+
+    --profit: 142 71% 45%;
+    --loss: 0 72% 58%;
+    --hold: 45 93% 58%;
+    --buy: 158 64% 52%;
+    --sell: 0 72% 58%;
+
+    --chart-grid: 160 12% 16%;
+    --chart-axis: 150 10% 60%;
+    --chart-text: 150 20% 95%;
+    --chart-accent: 158 64% 52%;
+    --chart-accent-soft: 158 40% 28%;
+    --chart-market: 150 8% 62%;
+    --chart-gain: 142 71% 45%;
+    --chart-loss: 0 72% 58%;
+    --chart-caution: 45 93% 58%;
+    --chart-cursor: 160 15% 13%;
+
+    --sector-1: 158 64% 52%;
+    --sector-2: 29 95% 58%;
+    --sector-3: 200 75% 58%;
+    --sector-4: 310 45% 68%;
+    --sector-5: 49 85% 55%;
+    --sector-6: 180 55% 45%;
+    --sector-7: 341 70% 68%;
+    --sector-8: 150 8% 68%;
+    --sector-9: 80 50% 55%;
+    --sector-10: 258 70% 74%;
+    --sector-other: 150 8% 50%;
+
+    --status-1: 142 71% 45%;
+    --status-2: 80 55% 55%;
+    --status-3: 45 93% 58%;
+    --status-4: 25 92% 60%;
+    --status-5: 0 72% 58%;
+    --status-0: 150 8% 62%;
+
+    --heat-hot: 8 80% 58%;
+    --heat-cold: 200 75% 58%;
+
+    --kbd-border: 160 12% 24%;
+    --overlay: 160 20% 2% / 0.7;
+    color-scheme: dark;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  /* Latin text and digits use Inter; Devanagari falls through to Noto Sans Devanagari,
+     then to the fonts Windows ships (Nirmala UI, Mangal) when offline. */
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', system-ui, sans-serif;
+  }
+
+  /* Devanagari needs more room above and below the line so matras are not clipped. */
+  html[lang="ne"] body {
+    line-height: 1.6;
+  }
+
+  /* Letter-spacing breaks the headline bar (shirorekha) between Devanagari letters and can
+     crowd conjuncts, so tracking utilities are neutralised in Nepali. */
+  html[lang="ne"] .tracking-tighter,
+  html[lang="ne"] .tracking-tight,
+  html[lang="ne"] .tracking-wide,
+  html[lang="ne"] .tracking-wider,
+  html[lang="ne"] .tracking-widest {
+    letter-spacing: normal;
+  }
+
+  /* Below lg a fixed tab bar (4rem plus the phone's safe area) sits at the bottom of the screen. */
+  @media (max-width: 1023.98px) {
+    body {
+      padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+    }
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Anything that shows a number */
+  .num,
+  table td,
+  table th {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+/* Sections reached by shortcuts or links land below the sticky header (64px) with some air. */
+[id] {
+  scroll-margin-top: 5rem;
+}
+
+@layer components {
+  /* Flat panel: 1px border, at most a very soft shadow */
+  .surface {
+    @apply bg-card border border-border rounded-lg;
+    box-shadow: 0 1px 2px 0 hsl(var(--foreground) / 0.04);
+  }
+
+  .text-profit {
+    @apply text-success;
+  }
+
+  .text-loss {
+    @apply text-destructive;
+  }
+
+  .bg-profit {
+    @apply bg-success;
+  }
+
+  .bg-loss {
+    @apply bg-destructive;
+  }
+
+  .recommendation-buy {
+    @apply bg-primary/10 text-primary border-primary/30;
+  }
+
+  .recommendation-sell {
+    @apply bg-destructive/10 text-destructive border-destructive/30;
+  }
+
+  .recommendation-hold {
+    @apply bg-warning/10 text-warning border-warning/30;
+  }
+
+  .recommendation-add {
+    @apply bg-success/10 text-success border-success/30;
+  }
+
+  .table-row-hover {
+    @apply hover:bg-muted;
+  }
+
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--border)) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+
+/* Dark theme: fixed Tailwind text colours used across older components map to readable tokens. */
+.dark .text-green-700, .dark .text-emerald-700, .dark .text-lime-700, .dark .text-green-800, .dark .text-emerald-800 { color: hsl(var(--success)); }
+.dark .text-red-700, .dark .text-rose-700, .dark .text-red-800 { color: hsl(var(--destructive)); }
+.dark .text-amber-700, .dark .text-yellow-700, .dark .text-orange-700, .dark .text-amber-800, .dark .text-yellow-800 { color: hsl(var(--warning)); }
+.dark .text-blue-700, .dark .text-indigo-700, .dark .text-sky-700, .dark .text-cyan-700, .dark .text-teal-700 { color: hsl(var(--primary)); }
+.dark .text-purple-700, .dark .text-pink-700 { color: hsl(var(--sector-10)); }
+.dark .text-slate-400, .dark .text-slate-500, .dark .text-slate-600, .dark .text-gray-500, .dark .text-gray-600 { color: hsl(var(--muted-foreground)); }
+
+::selection {
+  background: hsl(var(--primary) / 0.25);
+}
+
+* {
+  scrollbar-color: hsl(var(--border)) transparent;
+}
+
+/* News strip: one full copy scrolls left, then the second copy takes its place (seamless loop). */
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.ticker-track {
+  animation: ticker-scroll 60s linear infinite;
+}
+.ticker-viewport:hover .ticker-track,
+.ticker-viewport:focus-within .ticker-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track { animation: none !important; }
+  .ticker-viewport { overflow-x: auto; }
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

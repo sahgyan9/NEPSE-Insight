@@ -1,0 +1,50 @@
+{
+  "symbol": "BBC",
+  "full_name": "Bishal Bazar Company Limited",
+  "snapshots": [
+    {
+      "captured_at": "2026-12-16",
+      "reported_quarter": "2077-78-Q2",
+      "fiscal_year": "2077-78",
+      "quarter": 2,
+      "sector": "Trading",
+      "ltp_at_capture": null,
+      "pe_ratio": null,
+      "pb_ratio": 36.97,
+      "graham_number": null,
+      "discount_from_graham": null,
+      "eps_reported": 250.25,
+      "eps_ttm": null,
+      "book_value": null,
+      "roe": null,
+      "roa": null,
+      "net_margin_ttm": null,
+      "asset_turnover_ttm": null,
+      "net_profit_ttm": null,
+      "revenue_ttm": null,
+      "shares_outstanding": null,
+      "dividend_payout_ratio": null,
+      "dividend_to_ltp": 0.0,
+      "promoter_holding": 98.96,
+      "public_float": 1.04,
+      "week52_high": null,
+      "week52_low": null,
+      "sector_rankings": {
+        "pe_vs_sector": 0,
+        "pb_vs_sector": 0,
+        "roe_vs_sector": 0,
+        "roa_vs_sector": 0,
+        "dividend_yield_vs_sector": 0,
+        "peg_vs_sector": 0,
+        "yoy_vs_sector": 0
+      },
+      "last_trade_date": "2026-10-29",
+      "trade_volume": 249,
+      "trade_turnover": null,
+      "days_since_trade": 1,
+      "price_is_stale": false,
+      "name": "Bishal Bazar Company Limited"
+    }
+  ],
+  "sector": "Trading"
+}

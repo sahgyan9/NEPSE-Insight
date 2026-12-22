@@ -1,0 +1,46 @@
+{
+  "symbol": "NECO",
+  "full_name": "Neco Insurance Co. Ltd.",
+  "sector": "Non-Life Insurance",
+  "snapshots": [
+    {
+      "reported_quarter": "2082-83-Q4",
+      "fiscal_year": "2082-83",
+      "quarter": 4,
+      "ltp_at_capture": 523.9,
+      "pe_ratio": 50.374137101334,
+      "pb_ratio": 2.3147164298432,
+      "eps_ttm": 10.400178149873,
+      "book_value": 226.33441973515548,
+      "roe": 4.6457234023898,
+      "roa": 2.4181778059292,
+      "graham_number": 230.14,
+      "shares_outstanding": 27722782.806708,
+      "week52_high": 681.0,
+      "week52_low": 510.0,
+      "captured_at": "2026-11-15"
+    },
+    {
+      "reported_quarter": "2083-84-Q1",
+      "fiscal_year": "2083-84",
+      "quarter": 1,
+      "ltp_at_capture": 519.9,
+      "pe_ratio": 49.9,
+      "pb_ratio": 2.29,
+      "eps_ttm": 9.18,
+      "book_value": 223.26,
+      "roe": 4.1,
+      "roa": 2.05,
+      "net_margin_ttm": 7.61,
+      "graham_number": 214.74,
+      "net_profit_ttm": 254497170.0,
+      "revenue_ttm": 3346165630.0,
+      "shares_outstanding": 27722782.806708,
+      "week52_high": 681.0,
+      "week52_low": 510.0,
+      "captured_at": "2026-12-16",
+      "sector": "Others",
+      "name": "Neco Insurance Co. Ltd."
+    }
+  ]
+}

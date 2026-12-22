@@ -1,0 +1,30 @@
+{
+  "symbol": "YMHL",
+  "full_name": "Yambaling Hydropower Limited",
+  "sector": "Hydropower",
+  "snapshots": [
+    {
+      "reported_quarter": "2083-84-Q1",
+      "fiscal_year": "2083-84",
+      "quarter": 1,
+      "ltp_at_capture": 407.0,
+      "pe_ratio": 37.36,
+      "pb_ratio": 4.29,
+      "eps_ttm": 10.92,
+      "book_value": 95.08,
+      "roe": 11.49,
+      "roa": 4.08,
+      "graham_number": 152.84,
+      "shares_outstanding": 7000000.0,
+      "week52_high": 693.6,
+      "week52_low": 345.0,
+      "captured_at": "2026-12-16",
+      "net_margin_ttm": 27.32,
+      "net_profit_ttm": 76461040.0,
+      "revenue_ttm": 279903400.0,
+      "sector": "Hydropower",
+      "name": "Yambaling Hydropower Ltd.",
+      "trade_turnover": null
+    }
+  ]
+}

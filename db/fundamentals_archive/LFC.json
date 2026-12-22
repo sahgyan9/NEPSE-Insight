@@ -1,0 +1,29 @@
+{
+  "symbol": "LFC",
+  "full_name": "Lalitpur Finance Ltd.",
+  "sector": "Finance",
+  "snapshots": [
+    {
+      "reported_quarter": "2077-78-Q2",
+      "fiscal_year": "2077-78",
+      "quarter": 2,
+      "ltp_at_capture": null,
+      "pe_ratio": 2.1,
+      "pb_ratio": 1.2,
+      "eps_ttm": null,
+      "book_value": null,
+      "roe": null,
+      "roa": null,
+      "graham_number": null,
+      "net_profit_ttm": null,
+      "revenue_ttm": null,
+      "shares_outstanding": null,
+      "week52_high": null,
+      "week52_low": null,
+      "trade_turnover": null,
+      "captured_at": "2026-12-16",
+      "sector": "Finance",
+      "name": "Lalitpur Finance Ltd."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "symbol": "SFCL",
+  "full_name": "Samriddhi Finance Company Limited",
+  "sector": "Finance",
+  "snapshots": [
+    {
+      "reported_quarter": "2082-83-Q3",
+      "fiscal_year": "2082-83",
+      "quarter": 3,
+      "ltp_at_capture": 385.0,
+      "pe_ratio": 3083.33,
+      "pb_ratio": 6.14,
+      "eps_ttm": 0.12,
+      "book_value": 60.3,
+      "roe": 0.2,
+      "roa": 2.37,
+      "graham_number": 12.76,
+      "net_profit_ttm": 68382190.0,
+      "revenue_ttm": 268040210.0,
+      "shares_outstanding": 8189114.0,
+      "week52_high": null,
+      "week52_low": null,
+      "trade_turnover": null,
+      "captured_at": "2026-12-16",
+      "sector": "Finance",
+      "name": "Samriddhi Finance Company Limited",
+      "net_margin_ttm": 25.51
+    }
+  ]
+}
