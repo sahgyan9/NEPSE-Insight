@@ -46,14 +46,14 @@
       "name": "Kamana Sewa Bikas Bank Limited"
     },
     {
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-22",
       "reported_quarter": "2083-84-Q1",
       "fiscal_year": "2083-84",
       "quarter": 1,
       "sector": "Development Bank",
-      "ltp_at_capture": 471.0,
-      "pe_ratio": 19.65,
-      "pb_ratio": 2.91,
+      "ltp_at_capture": 472.1,
+      "pe_ratio": 19.72,
+      "pb_ratio": 2.92,
       "graham_number": 290.22,
       "discount_from_graham": 0.6412,
       "eps_reported": 23.13,

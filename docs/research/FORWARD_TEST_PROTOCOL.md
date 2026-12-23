@@ -192,3 +192,33 @@ backtest returns, so the forward test, not the backtest, is its test.
 recording time, so every record carries the v3 code. The data correction makes NICA and SFCL
 eligible again; they had been excluded on NPL values of 981% and 809%.
 
+### 2026-12-22: first record made (rebalance 2026-12-16); two input issues reported, not changed
+
+**Record.** `db/research/forward_test/2026-12-16.json`, created 2026-12-22 16:48:49 UTC, 6 days
+after the rebalance date (not late). Signal 2026-12-16, entry 2026-12-17; 35 holdings from 187
+eligible of 326 companies; 278 had a 2083-84 Q1 report. Quarterly reports were refreshed on 16
+and 22 December and prices on 22 December; the inputs are committed as `4a0aa2d`, and the tests
+passed on them (420, 1 skipped). Because the record was made on day 6, prices for the entry
+session and three later sessions already existed. The refreshed data was accepted on data checks
+and counts alone, before any pick was written or read.
+
+**Issue 1: trailing EPS changed definition after the Phase 2 run.** The harvest pipeline was
+changed on 26 November (`c26e142`; data in `bdf5be8`). Against the data just before it,
+`computed.eps_ttm` differs by more than 1% in 1,292 of 4,911 quarter rows (220 companies). In the
+Phase 2 data (`05c8ffe`) a Q1-Q3 row usually held the source's annualised year-to-date EPS (1,366
+of 1,451 rows checked); this record uses the trailing 12-month value. `build_record()` reads the
+field for P/E, the Graham discount and the EPS trend, so the forward inputs are not defined
+exactly as the Phase 2 inputs were. The source's `EPS Reported` stays in `db/quarterly`, so this
+period can be re-scored on the old definition as a sensitivity check.
+
+**Issue 2: the signal-day price is restated for later corporate actions.** `build_record()` takes
+the signal-day close from the adjusted price series. Between the signal date and the day of the
+record, corporate-action adjustments restated the 16 December close of 13 companies (6 eligible,
+3 holdings), so their P/E, P/B and Graham discount use a price that differs from the one quoted
+that day. In the 22 December refresh the source also restated book value per share for DDBL,
+LLBS, MAKAR, MSLB, NHDL, PRIN, SHIVAM, SHIVM and SHL, and did not restate EPS. Phase 2 used the
+same function, so each past signal close there is restated for every later action: a possible
+look-ahead in the backtest. Its size has not been measured.
+
+**Status.** No code, rule or `FROZEN` hash was changed, and the record is left as written.
+

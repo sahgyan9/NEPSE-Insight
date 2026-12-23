@@ -8,7 +8,7 @@
       "fy": "2072-73",
       "quarter": 1,
       "quarter_label": "Q1 72-73",
-      "parsed_at": "2026-12-16T16:30:51.858362",
+      "parsed_at": "2026-12-22T20:51:45.894004",
       "raw": {
         "Paid Up Capital": 50000000.0,
         "Reserve and Surplus": 43137000.0,
@@ -111,7 +111,7 @@
       "fy": "2072-73",
       "quarter": 2,
       "quarter_label": "Q2 72-73",
-      "parsed_at": "2026-12-16T16:30:51.858317",
+      "parsed_at": "2026-12-22T20:51:45.893931",
       "raw": {
         "Paid Up Capital": 50000000.0,
         "Reserve and Surplus": 55313000.0,
@@ -214,7 +214,7 @@
       "fy": "2072-73",
       "quarter": 3,
       "quarter_label": "Q3 72-73",
-      "parsed_at": "2026-12-16T16:30:51.858273",
+      "parsed_at": "2026-12-22T20:51:45.893854",
       "raw": {
         "Paid Up Capital": 50000000.0,
         "Reserve and Surplus": 61481000.0,
@@ -317,7 +317,7 @@
       "fy": "2072-73",
       "quarter": 4,
       "quarter_label": "Q4 72-73",
-      "parsed_at": "2026-12-16T16:30:51.858225",
+      "parsed_at": "2026-12-22T20:51:45.893779",
       "raw": {
         "Paid Up Capital": 50000000.0,
         "Reserve and Surplus": 76458000.0,
@@ -420,7 +420,7 @@
       "fy": "2073-74",
       "quarter": 1,
       "quarter_label": "Q1 73-74",
-      "parsed_at": "2026-12-16T16:30:51.858181",
+      "parsed_at": "2026-12-22T20:51:45.893707",
       "raw": {
         "Paid Up Capital": 50000000.0,
         "Reserve and Surplus": 66882000.0,
@@ -548,7 +548,7 @@
       "fy": "2073-74",
       "quarter": 2,
       "quarter_label": "Q2 73-74",
-      "parsed_at": "2026-12-16T16:30:51.858136",
+      "parsed_at": "2026-12-22T20:51:45.893633",
       "raw": {
         "Paid Up Capital": 50000000.0,
         "Reserve and Surplus": 75462000.0,
@@ -676,7 +676,7 @@
       "fy": "2073-74",
       "quarter": 3,
       "quarter_label": "Q3 73-74",
-      "parsed_at": "2026-12-16T16:30:51.858091",
+      "parsed_at": "2026-12-22T20:51:45.893558",
       "raw": {
         "Paid Up Capital": 50000000.0,
         "Reserve and Surplus": 82236000.0,
@@ -804,7 +804,7 @@
       "fy": "2073-74",
       "quarter": 4,
       "quarter_label": "Q4 73-74",
-      "parsed_at": "2026-12-16T16:30:51.858043",
+      "parsed_at": "2026-12-22T20:51:45.893482",
       "raw": {
         "Paid Up Capital": 82500000.0,
         "Reserve and Surplus": 52738000.0,
@@ -932,7 +932,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T16:30:51.857997",
+      "parsed_at": "2026-12-22T20:51:45.893405",
       "raw": {
         "Paid Up Capital": 312875000.0,
         "Reserve and Surplus": 211924000.0,
@@ -1062,7 +1062,7 @@
       "fy": "2078-79",
       "quarter": 4,
       "quarter_label": "Q4 78-79",
-      "parsed_at": "2026-12-16T16:30:51.857949",
+      "parsed_at": "2026-12-22T20:51:45.893329",
       "raw": {
         "Paid Up Capital": 312875000.0,
         "Reserve and Surplus": 227383000.0,
@@ -1192,7 +1192,7 @@
       "fy": "2079-80",
       "quarter": 1,
       "quarter_label": "Q1 79-80",
-      "parsed_at": "2026-12-16T16:30:51.857903",
+      "parsed_at": "2026-12-22T20:51:45.893253",
       "raw": {
         "Paid Up Capital": 312875000.0,
         "Reserve and Surplus": 240458000.0,
@@ -1322,7 +1322,7 @@
       "fy": "2079-80",
       "quarter": 2,
       "quarter_label": "Q2 79-80",
-      "parsed_at": "2026-12-16T16:30:51.857852",
+      "parsed_at": "2026-12-22T20:51:45.893174",
       "raw": {
         "Paid Up Capital": 312875410.0,
         "Reserve and Surplus": 253689000.0,
@@ -1449,7 +1449,7 @@
       "fy": "2079-80",
       "quarter": 3,
       "quarter_label": "Q3 79-80",
-      "parsed_at": "2026-12-16T16:30:51.857807",
+      "parsed_at": "2026-12-22T20:51:45.893100",
       "raw": {
         "Paid Up Capital": 372321740.0,
         "Reserve and Surplus": 172717930.0,
@@ -1577,7 +1577,7 @@
       "fy": "2079-80",
       "quarter": 4,
       "quarter_label": "Q4 79-80",
-      "parsed_at": "2026-12-16T16:30:51.857762",
+      "parsed_at": "2026-12-22T20:51:45.893025",
       "raw": {
         "Paid Up Capital": 372321740.0,
         "Reserve and Surplus": 69509660.0,
@@ -1708,7 +1708,7 @@
       "fy": "2080-81",
       "quarter": 1,
       "quarter_label": "Q1 80-81",
-      "parsed_at": "2026-12-16T16:30:51.857716",
+      "parsed_at": "2026-12-22T20:51:45.892948",
       "raw": {
         "Paid Up Capital": 372321740.0,
         "Reserve and Surplus": 188307430.0,
@@ -1839,7 +1839,7 @@
       "fy": "2080-81",
       "quarter": 2,
       "quarter_label": "Q2 80-81",
-      "parsed_at": "2026-12-16T16:30:51.857669",
+      "parsed_at": "2026-12-22T20:51:45.892868",
       "raw": {
         "Paid Up Capital": 372321740.0,
         "Reserve and Surplus": 225113280.0,
@@ -1969,7 +1969,7 @@
       "fy": "2080-81",
       "quarter": 3,
       "quarter_label": "Q3 80-81",
-      "parsed_at": "2026-12-16T16:30:51.857619",
+      "parsed_at": "2026-12-22T20:51:45.892792",
       "raw": {
         "Paid Up Capital": 372321740.0,
         "Reserve and Surplus": 238970040.0,
@@ -2099,7 +2099,7 @@
       "fy": "2080-81",
       "quarter": 4,
       "quarter_label": "Q4 80-81",
-      "parsed_at": "2026-12-16T16:30:51.857571",
+      "parsed_at": "2026-12-22T20:51:45.892716",
       "raw": {
         "Paid Up Capital": 372321740.0,
         "Reserve and Surplus": 270667150.0,
@@ -2230,7 +2230,7 @@
       "fy": "2081-82",
       "quarter": 1,
       "quarter_label": "Q1 81-82",
-      "parsed_at": "2026-12-16T16:30:51.857523",
+      "parsed_at": "2026-12-22T20:51:45.892639",
       "raw": {
         "Paid Up Capital": 372321740.0,
         "Reserve and Surplus": 286272980.0,
@@ -2360,7 +2360,7 @@
       "fy": "2081-82",
       "quarter": 2,
       "quarter_label": "Q2 81-82",
-      "parsed_at": "2026-12-16T16:30:52.077422",
+      "parsed_at": "2026-12-22T20:51:46.043867",
       "raw": {
         "Paid Up Capital": 407692310.0,
         "Reserve and Surplus": 290451140.0,
@@ -2496,7 +2496,7 @@
       "fy": "2081-82",
       "quarter": 3,
       "quarter_label": "Q3 81-82",
-      "parsed_at": "2026-12-16T16:30:52.077409",
+      "parsed_at": "2026-12-22T20:51:46.043845",
       "raw": {
         "Paid Up Capital": 407692310.0,
         "Reserve and Surplus": 312237720.0,
@@ -2632,7 +2632,7 @@
       "fy": "2081-82",
       "quarter": 4,
       "quarter_label": "Q4 81-82",
-      "parsed_at": "2026-12-16T16:30:52.077396",
+      "parsed_at": "2026-12-22T20:51:46.043823",
       "raw": {
         "Paid Up Capital": 407692310.0,
         "Reserve and Surplus": 352406810.0,
@@ -2768,7 +2768,7 @@
       "fy": "2082-83",
       "quarter": 1,
       "quarter_label": "Q1 82-83",
-      "parsed_at": "2026-12-16T16:30:52.077383",
+      "parsed_at": "2026-12-22T20:51:46.043801",
       "raw": {
         "Paid Up Capital": 407692310.0,
         "Reserve and Surplus": 373065720.0,
@@ -2907,7 +2907,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T16:30:52.077370",
+      "parsed_at": "2026-12-22T20:51:46.043779",
       "raw": {
         "Paid Up Capital": 448461540.0,
         "Reserve and Surplus": 290141030.0,
@@ -3045,7 +3045,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T16:30:52.077357",
+      "parsed_at": "2026-12-22T20:51:46.043756",
       "raw": {
         "Paid Up Capital": 448461540.0,
         "Reserve and Surplus": 246454770.0,
@@ -3184,7 +3184,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T16:30:52.077343",
+      "parsed_at": "2026-12-22T20:51:46.043732",
       "raw": {
         "Paid Up Capital": 448461540.0,
         "Reserve and Surplus": 353081130.0,
@@ -3323,7 +3323,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T16:30:52.077323",
+      "parsed_at": "2026-12-22T20:51:46.043693",
       "raw": {
         "Paid Up Capital": 448461540.0,
         "Reserve and Surplus": 363608810.0,
@@ -3462,5 +3462,5 @@
       ]
     }
   ],
-  "last_updated": "2026-12-16T16:30:53.703541"
+  "last_updated": "2026-12-22T20:51:48.264611"
 }

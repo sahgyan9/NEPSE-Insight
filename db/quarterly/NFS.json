@@ -8,7 +8,7 @@
       "fy": "2071-72",
       "quarter": 4,
       "quarter_label": "Q4 71-72",
-      "parsed_at": "2026-12-16T16:54:12.466901",
+      "parsed_at": "2026-12-22T21:14:27.225158",
       "raw": {
         "EPS(Rs.)": -20.34
       },
@@ -64,7 +64,7 @@
       "fy": "2072-73",
       "quarter": 4,
       "quarter_label": "Q4 72-73",
-      "parsed_at": "2026-12-16T16:54:12.466895",
+      "parsed_at": "2026-12-22T21:14:27.225152",
       "raw": {
         "EPS(Rs.)": 26.73
       },
@@ -120,7 +120,7 @@
       "fy": "2073-74",
       "quarter": 4,
       "quarter_label": "Q4 73-74",
-      "parsed_at": "2026-12-16T16:54:12.466888",
+      "parsed_at": "2026-12-22T21:14:27.225145",
       "raw": {
         "EPS(Rs.)": 18.67
       },
@@ -176,7 +176,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T16:54:12.466882",
+      "parsed_at": "2026-12-22T21:14:27.225139",
       "raw": {
         "Paid Up Capital": 493496000.0,
         "Share Premium": 21957000.0,
@@ -291,7 +291,7 @@
       "fy": "2078-79",
       "quarter": 4,
       "quarter_label": "Q4 78-79",
-      "parsed_at": "2026-12-16T16:54:12.466823",
+      "parsed_at": "2026-12-22T21:14:27.225079",
       "raw": {
         "Paid Up Capital": 725472000.0,
         "Share Premium": 51039000.0,
@@ -409,7 +409,7 @@
       "fy": "2079-80",
       "quarter": 1,
       "quarter_label": "Q1 79-80",
-      "parsed_at": "2026-12-16T16:54:12.466761",
+      "parsed_at": "2026-12-22T21:14:27.225016",
       "raw": {
         "Paid Up Capital": 725272000.0,
         "Share Premium": 51039000.0,
@@ -527,7 +527,7 @@
       "fy": "2079-80",
       "quarter": 2,
       "quarter_label": "Q2 79-80",
-      "parsed_at": "2026-12-16T16:54:12.466702",
+      "parsed_at": "2026-12-22T21:14:27.224957",
       "raw": {
         "Paid Up Capital": 727298000.0,
         "Share Premium": 51039000.0,
@@ -645,7 +645,7 @@
       "fy": "2079-80",
       "quarter": 3,
       "quarter_label": "Q3 79-80",
-      "parsed_at": "2026-12-16T16:54:12.466644",
+      "parsed_at": "2026-12-22T21:14:27.224897",
       "raw": {
         "Paid Up Capital": 727298000.0,
         "Share Premium": 51039000.0,
@@ -791,7 +791,7 @@
       "fy": "2079-80",
       "quarter": 4,
       "quarter_label": "Q4 79-80",
-      "parsed_at": "2026-12-16T16:54:12.466582",
+      "parsed_at": "2026-12-22T21:14:27.224833",
       "raw": {
         "Paid Up Capital": 727548000.0,
         "Share Premium": 51039000.0,
@@ -937,7 +937,7 @@
       "fy": "2080-81",
       "quarter": 1,
       "quarter_label": "Q1 80-81",
-      "parsed_at": "2026-12-16T16:54:12.466522",
+      "parsed_at": "2026-12-22T21:14:27.224770",
       "raw": {
         "Paid Up Capital": 729502000.0,
         "Share Premium": 51054000.0,
@@ -1083,7 +1083,7 @@
       "fy": "2080-81",
       "quarter": 2,
       "quarter_label": "Q2 80-81",
-      "parsed_at": "2026-12-16T16:54:12.466462",
+      "parsed_at": "2026-12-22T21:14:27.224708",
       "raw": {
         "Paid Up Capital": 729496750.0,
         "Share Premium": 51059590.0,
@@ -1229,7 +1229,7 @@
       "fy": "2080-81",
       "quarter": 3,
       "quarter_label": "Q3 80-81",
-      "parsed_at": "2026-12-16T16:54:12.466366",
+      "parsed_at": "2026-12-22T21:14:27.224562",
       "raw": {
         "Paid Up Capital": 729496750.0,
         "Share Premium": 51059590.0,
@@ -1375,7 +1375,7 @@
       "fy": "2080-81",
       "quarter": 4,
       "quarter_label": "Q4 80-81",
-      "parsed_at": "2026-12-16T16:54:12.466150",
+      "parsed_at": "2026-12-22T21:14:27.224364",
       "raw": {
         "Paid Up Capital": 729906750.0,
         "Share Premium": 51082370.0,
@@ -1521,7 +1521,7 @@
       "fy": "2081-82",
       "quarter": 1,
       "quarter_label": "Q1 81-82",
-      "parsed_at": "2026-12-16T16:54:12.465931",
+      "parsed_at": "2026-12-22T21:14:27.224167",
       "raw": {
         "Paid Up Capital": 729906750.0,
         "Share Premium": 51082370.0,
@@ -1667,7 +1667,7 @@
       "fy": "2081-82",
       "quarter": 2,
       "quarter_label": "Q2 81-82",
-      "parsed_at": "2026-12-16T16:54:12.680324",
+      "parsed_at": "2026-12-22T21:14:27.384092",
       "raw": {
         "Paid Up Capital": 729906750.0,
         "Share Premium": 51082370.0,
@@ -1816,7 +1816,7 @@
       "fy": "2081-82",
       "quarter": 3,
       "quarter_label": "Q3 81-82",
-      "parsed_at": "2026-12-16T16:54:12.680309",
+      "parsed_at": "2026-12-22T21:14:27.384069",
       "raw": {
         "Paid Up Capital": 729906750.0,
         "Share Premium": 51082370.0,
@@ -1967,7 +1967,7 @@
       "fy": "2081-82",
       "quarter": 4,
       "quarter_label": "Q4 81-82",
-      "parsed_at": "2026-12-16T16:54:12.680295",
+      "parsed_at": "2026-12-22T21:14:27.384049",
       "raw": {
         "Paid Up Capital": 759446750.0,
         "Share Premium": 51100370.0,
@@ -2118,7 +2118,7 @@
       "fy": "2082-83",
       "quarter": 1,
       "quarter_label": "Q1 82-83",
-      "parsed_at": "2026-12-16T16:54:12.680281",
+      "parsed_at": "2026-12-22T21:14:27.384028",
       "raw": {
         "Paid Up Capital": 759446750.0,
         "Share Premium": 51100370.0,
@@ -2268,7 +2268,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T16:54:12.680270",
+      "parsed_at": "2026-12-22T21:14:27.384012",
       "raw": {
         "Paid Up Capital": 775646750.0,
         "Share Premium": 51100370.0,
@@ -2421,7 +2421,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T16:54:12.680259",
+      "parsed_at": "2026-12-22T21:14:27.383996",
       "raw": {
         "Paid Up Capital": 775646750.0,
         "Share Premium": 51100370.0,
@@ -2574,7 +2574,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T16:54:12.680246",
+      "parsed_at": "2026-12-22T21:14:27.383979",
       "raw": {
         "Paid Up Capital": 778146750.0,
         "Share Premium": 51100370.0,
@@ -2727,7 +2727,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T16:54:12.680228",
+      "parsed_at": "2026-12-22T21:14:27.383956",
       "raw": {
         "Paid Up Capital": 778146750.0,
         "Share Premium": 51100370.0,
@@ -2882,5 +2882,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-16T16:54:14.373472"
+  "last_updated": "2026-12-22T21:14:29.179356"
 }

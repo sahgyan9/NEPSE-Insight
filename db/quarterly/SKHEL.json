@@ -8,7 +8,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T17:35:58.344771",
+      "parsed_at": "2026-12-22T21:55:49.611925",
       "raw": {
         "Paid Up Capital": 551739400.0,
         "Reserve and Surplus": -28096890.0,
@@ -104,7 +104,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T17:35:58.532070",
+      "parsed_at": "2026-12-22T21:55:49.765293",
       "raw": {
         "Paid Up Capital": 689674400.0,
         "Reserve and Surplus": -55737910.0,
@@ -203,7 +203,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T17:35:58.532059",
+      "parsed_at": "2026-12-22T21:55:49.765279",
       "raw": {
         "Paid Up Capital": 689674400.0,
         "Reserve and Surplus": -66334150.0,
@@ -303,7 +303,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T17:35:58.532043",
+      "parsed_at": "2026-12-22T21:55:49.765259",
       "raw": {
         "Paid Up Capital": 689674400.0,
         "Reserve and Surplus": -3218700.0,
@@ -405,5 +405,5 @@
       "sector": "Hydropower"
     }
   ],
-  "last_updated": "2026-12-16T17:36:00.196066"
+  "last_updated": "2026-12-22T21:55:51.537838"
 }

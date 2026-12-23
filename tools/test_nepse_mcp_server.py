@@ -6,6 +6,7 @@ import json
 import os
 import subprocess
 import sys
+from datetime import date, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -143,13 +144,49 @@ def test_get_company_profile_batch_and_compact():
     assert "error" in too_many
 
 
-def test_get_dividends_open_yield_sort_and_book_closure_warning():
+def _notice_for_scb(monkeypatch, closes_in: int):
+    """One notice naming two companies and filed under SONA only, dated around today, so the
+    tests do not expire. SCB's own dividend row has no book closure date."""
+    day = lambda n: (date.today() + timedelta(days=n)).isoformat()
+    event = {"symbol": "SONA", "event_type": "book_closure", "date": day(closes_in - 1), "action_date": day(closes_in - 1),
+             "action_kind": "last_buy_day", "link": "https://example.test/notice",
+             "headline": "Reminder! Last Day to Grab Dividend Proposed by Sonapur Minerals and Oil Limited And Standard Chartered Bank",
+             "fields": {"book_close_date": day(closes_in), "purpose": "dividend", "fiscal_year": "2082/83"}}
+    row = lambda **k: {"fiscalYear": "082-083", "bonusPercent": 0.0, "cashPercent": 16.0, "totalPercent": 16.0,
+                       "bookClosureDateAD": "", "bookClosureDateBS": "", "status": "-1", **k}
+    companies = {"SCB": ("Standard Chartered Bank Nepal Limited", row()),
+                 "NABIL": ("Nabil Bank Limited", row(status="Closed", bookClosureDateAD=day(-60))),
+                 "API": ("API Power Company Limited", row(status="0", bookClosureDateAD=day(-20))),
+                 "HDL": ("Himalayan Distillery Limited", row(status="0", bookClosureDateAD=day(20)))}
+    fake = {"news_events.json": {"events": [event]},
+            "dividend_data.json": {s: {"symbol": s, "companyName": n, "dividends": [r]} for s, (n, r) in companies.items()}}
+    real = srv._read_json
+    monkeypatch.setattr(srv, "_read_json", lambda path, default=None: fake.get(os.path.basename(path)) or real(path, default))
+
+
+def test_passed_book_closure_is_not_open_whatever_the_status_says(monkeypatch):
+    _notice_for_scb(monkeypatch, closes_in=-3)
+    symbols = lambda status: {c["symbol"] for c in _call_tool("get_dividends", {"status": status, "limit": 100})["companies"]}
+    assert symbols("open") == {"HDL"}
+    assert symbols("closed") == {"SCB", "NABIL", "API"}      # SCB's date comes from the news notice
+    scb = _call_tool("get_dividends", {"symbol": "SCB", "status": "closed"})["companies"][0]["dividends"][0]
+    assert scb["bookClosureDateAD"] and scb["bookClosureSource"] == "news"
+
+
+def test_no_real_dividend_is_open_after_its_book_closed():
+    for c in _call_tool("get_dividends", {"status": "open", "limit": 100})["companies"]:
+        for d in c["dividends"]:
+            assert not d["bookClosureDateAD"] or d["bookClosureDateAD"] >= date.today().isoformat(), c["symbol"]
+
+
+def test_get_dividends_open_yield_sort_and_book_closure_warning(monkeypatch):
+    _notice_for_scb(monkeypatch, closes_in=1)
     open_divs = _call_tool("get_dividends", {"status": "open", "sort_by": "total_yield", "limit": 100})
     assert open_divs["status"] == "open"
     assert open_divs["sortBy"] == "total_yield"
     assert open_divs["returnedCount"] <= 100
     open_syms = {c["symbol"] for c in open_divs["companies"]}
-    assert "NABIL" not in open_syms  # NABIL 082-083 book closure 2026-09-30 is closed
+    assert "NABIL" not in open_syms
     assert "SCB" in open_syms
 
     # Verify descending total_yield ordering
@@ -182,7 +219,8 @@ def test_get_dividends_open_yield_sort_and_book_closure_warning():
     assert bc_sorted["companies"][0]["dividends"][0]["bookClosureDateAD"] != "" or bc_sorted["companies"][0]["bookClosureWarnings"]
 
 
-def test_simulate_deployment():
+def test_simulate_deployment(monkeypatch):
+    _notice_for_scb(monkeypatch, closes_in=1)
     sim = _call_tool("simulate_deployment", {
         "budget": 100000,
         "candidates": ["SCB", "SAHAS"],

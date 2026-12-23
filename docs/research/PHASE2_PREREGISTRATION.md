@@ -351,3 +351,49 @@ The one changed slot is in Finance: GFCL, previously excluded on an NPL of 104.1
 ICFC (rebalance of 2025-12-16 at lags 45 and 60, 2026-03-15 at lag 90). No conclusion changes.
 The large effect is on the live ranking and so on the forward test: NICA and SFCL are eligible
 again.
+
+### 2026-12-23: signal-day valuation used adjusted prices instead of the signal-date close
+
+**What was wrong.** The point-in-time table above says P/E, P/B and the Graham discount are
+"recomputed from the signal-date close", and the test design uses adjusted closes only for
+returns. `build_record()` took the signal-day price from the adjusted series for both. That series
+restates a past close for every bonus or rights issue made later, so the scorer saw a price nobody
+was quoted that day: a look-ahead. The dividend yield uses the same price. This is an error in the
+code against the pre-registered rule. It has been there since the first run.
+
+**Why it matters.** The per-share figures in the Phase 2 data are not restated. In quarters later
+followed by an issue, book value per share matches the share count of that time in 1,802 of 1,847
+rows, and EPS in 1,789 of 1,843. A restated price divided by an unrestated EPS makes a company
+that later issued shares look cheaper than it was. At lag 60, 1,605 of 4,044 company-dates (320 of
+487 picks) used a price more than 1% away from the quoted one, typically about 13% below it.
+
+**Effect.** As run against the quoted close on the signal date, everything else the same (data
+`05c8ffe`; returns on adjusted closes in both):
+
+| Scorer | Lag | Gross / yr | Net / yr | Sector-matched / yr | Mean excess per period (t) | Mean IC (t) | Picks changed |
+|---|---|---|---|---|---|---|---|
+| v2 | 45 | 17.2% to 16.4% | 15.7% to 14.9% | 14.7% | +0.50% (0.70) to +0.33% (0.44) | 0.088 (1.95) to 0.085 (1.90) | 20 of 490 |
+| v2 | 60 | 13.4% to 13.4% | 12.1% to 12.1% | 13.8% | -0.15% (-0.21) to -0.14% (-0.19) | 0.074 (1.56) to 0.070 (1.50) | 21 of 487 |
+| v2 | 90 | 11.8% to 11.6% | 10.4% to 10.1% | 11.7% | -0.01% (-0.02) to -0.06% (-0.10) | 0.078 (1.64) to 0.075 (1.60) | 14 of 488 |
+| v3 | 45 | 17.2% to 16.8% | 15.7% to 15.2% | 14.7% | +0.50% (0.72) to +0.41% (0.55) | 0.088 (1.95) to 0.085 (1.90) | 20 of 490 |
+| v3 | 60 | 14.0% to 13.6% | 12.7% to 12.2% | 13.8% | +0.00% (0.00) to -0.10% (-0.13) | 0.077 (1.62) to 0.072 (1.53) | 24 of 487 |
+| v3 | 90 | 12.3% to 11.6% | 10.9% to 10.1% | 11.7% | +0.11% (0.18) to -0.06% (-0.11) | 0.080 (1.67) to 0.076 (1.62) | 22 of 488 |
+
+No conclusion changes: no evidence of outperformance, and a weak, borderline selection signal that
+sits in the last 7 periods. The error flattered the mean IC slightly at every lag. The v2 lead over
+the sector-matched benchmark at lag 45, net of costs, falls from 1.0 to 0.2 points a year.
+
+**How it was checked.** `tools/sensitivity_phase2_inputs.py` reproduces the headline rows of
+`PHASE2_RESULTS.md` before changing the price. A second, separate calculation that overwrites the
+price-based fields after `build_record()` gave the same picks in all 15 periods, for both scorers
+and all three lags. Other variants are in [PHASE2_INPUT_SENSITIVITY.md](PHASE2_INPUT_SENSITIVITY.md).
+
+**Decision (2026-12-23).**
+
+- The paper reports the quoted-close figures as the corrected Phase 2 result (v2), with the
+  as-run figures beside them, and says the error was found after the results were known.
+- `PHASE2_RESULTS.md` keeps the as-run figures; this entry holds the corrected ones.
+- `build_record()` is not changed. It is shared with the forward test, which already has a record.
+  There only issues made between the signal date and the recording date can restate the price (13
+  companies, 3 of them holdings, in the first record). Forward records should be made as soon as
+  the entry session exists, and any change to the builder needs its own entry in the forward log.

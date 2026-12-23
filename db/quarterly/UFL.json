@@ -8,7 +8,7 @@
       "fy": "2076-77",
       "quarter": 3,
       "quarter_label": "Q3 76-77",
-      "parsed_at": "2026-12-16T17:50:52.863025",
+      "parsed_at": "2026-12-22T22:10:08.196215",
       "raw": {
         "Paid Up Capital": 1040835000.0,
         "Reserves": 241605000.0,
@@ -104,7 +104,7 @@
       "fy": "2076-77",
       "quarter": 4,
       "quarter_label": "Q4 76-77",
-      "parsed_at": "2026-12-16T17:50:52.862874",
+      "parsed_at": "2026-12-22T22:10:08.196057",
       "raw": {
         "Paid Up Capital": 1040834650.0,
         "Reserves": 240965530.0,
@@ -200,7 +200,7 @@
       "fy": "2077-78",
       "quarter": 1,
       "quarter_label": "Q1 77-78",
-      "parsed_at": "2026-12-16T17:50:52.862655",
+      "parsed_at": "2026-12-22T22:10:08.195858",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -252,7 +252,7 @@
       "fy": "2077-78",
       "quarter": 2,
       "quarter_label": "Q2 77-78",
-      "parsed_at": "2026-12-16T17:50:52.862638",
+      "parsed_at": "2026-12-22T22:10:08.195843",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -304,7 +304,7 @@
       "fy": "2077-78",
       "quarter": 3,
       "quarter_label": "Q3 77-78",
-      "parsed_at": "2026-12-16T17:50:52.862606",
+      "parsed_at": "2026-12-22T22:10:08.195815",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -352,5 +352,5 @@
       "sector": "Finance"
     }
   ],
-  "last_updated": "2026-12-16T17:50:53.057206"
+  "last_updated": "2026-12-22T22:10:08.401090"
 }

@@ -200,6 +200,8 @@ def load_universe_v4(max_behind=LSL.MAX_QUARTERS_BEHIND):
         if qs:
             enrich_record_from_quarter(rec, qs[-1])
 
+    LSL.refresh_valuation(kept)
+
     turnovers = compute_20d_median_turnovers()
     for sym, rec in kept.items():
         if sym in turnovers:

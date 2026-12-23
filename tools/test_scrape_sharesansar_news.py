@@ -96,6 +96,17 @@ def test_fetch_company_news_uses_numeric_companyid_and_handles_404():
     assert missing == []
 
 
+def test_articles_of_a_longer_ticker_are_dropped_and_shared_ones_kept():
+    aliases = {"HDL": ["himalayan distillery limited"], "NHDL": ["nepal hydro developer"],
+               "SAHAS": ["sahas urja limited"], "SHL": ["soaltee hotel limited"], "MSHL": ["mid solu hydropower limited"]}
+    items = lambda *h: [{"headline": x} for x in h]
+    own, shared, roundup = "Himalayan Distillery Announces 25% Dividend", "Sahas Urja Tops Margin Lending Investment", "Government Announces Top Taxpayers"
+    kept = scraper.drop_misfiled("HDL", items(own, shared, "Nepal Hydro Developer Limited Proposes 10% Bonus Share", roundup), aliases)
+    assert [i["headline"] for i in kept] == [own, shared, roundup]
+    assert scraper.drop_misfiled("SHL", items("Mid Solu Hydropower Basic Shareholder Plans to Sell 100,000 Shares"), aliases) == []
+    assert len(scraper.drop_misfiled("NHDL", items("Nepal Hydro Developer Limited Proposes 10% Bonus Share"), aliases)) == 1
+
+
 def test_news_db_has_no_substring_cross_contamination():
     db_path = scraper.DB_PATH
     if not os.path.exists(db_path):

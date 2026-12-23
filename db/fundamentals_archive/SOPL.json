@@ -25,6 +25,29 @@
       "sector": "Manufacturing",
       "name": "Sopan Pharmaceuticals Limited",
       "trade_turnover": null
+    },
+    {
+      "reported_quarter": "2083-84-Q1",
+      "fiscal_year": "2083-84",
+      "quarter": 1,
+      "ltp_at_capture": 517.0,
+      "pe_ratio": -143.61,
+      "pb_ratio": 4.29,
+      "eps_ttm": -3.6,
+      "book_value": 120.51,
+      "roe": -2.99,
+      "roa": 0.33,
+      "graham_number": 37.69,
+      "net_profit_ttm": 8928360.0,
+      "revenue_ttm": 511472510.0,
+      "shares_outstanding": 17160000.0,
+      "week52_high": 1120.0,
+      "week52_low": 304.1,
+      "trade_turnover": null,
+      "captured_at": "2026-12-22",
+      "sector": "Manufacturing",
+      "name": "Sopan Pharmaceuticals Limited",
+      "net_margin_ttm": 1.75
     }
   ]
 }

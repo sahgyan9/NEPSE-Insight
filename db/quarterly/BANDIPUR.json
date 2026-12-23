@@ -8,7 +8,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T15:44:06.301666",
+      "parsed_at": "2026-12-22T20:05:38.442257",
       "raw": {
         "Paid Up Capital": 2829993000.0,
         "Reserve and Surplus": -213043530.0,
@@ -112,7 +112,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T15:44:06.301645",
+      "parsed_at": "2026-12-22T20:05:38.442237",
       "raw": {
         "Paid Up Capital": 2829993000.0,
         "Reserve and Surplus": -229305910.0,
@@ -219,7 +219,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T15:44:06.301619",
+      "parsed_at": "2026-12-22T20:05:38.442212",
       "raw": {
         "Paid Up Capital": 2829993000.0,
         "Reserve and Surplus": -242956900.0,
@@ -326,7 +326,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T15:44:06.301582",
+      "parsed_at": "2026-12-22T20:05:38.442176",
       "raw": {
         "Paid Up Capital": 2829993000.0,
         "Reserve and Surplus": -257651150.0,
@@ -428,5 +428,5 @@
       "sector": "Hotels & Tourism"
     }
   ],
-  "last_updated": "2026-12-16T15:44:08.057565"
+  "last_updated": "2026-12-22T20:05:40.928554"
 }

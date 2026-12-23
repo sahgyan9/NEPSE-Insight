@@ -8,7 +8,7 @@
       "fy": "2068-69",
       "quarter": 4,
       "quarter_label": "Q4 68-69",
-      "parsed_at": "2026-12-16T16:46:48.208577",
+      "parsed_at": "2026-12-22T21:07:16.292593",
       "raw": {
         "EPS(Rs.)": 40.28
       },
@@ -64,7 +64,7 @@
       "fy": "2069-70",
       "quarter": 4,
       "quarter_label": "Q4 69-70",
-      "parsed_at": "2026-12-16T16:46:48.208555",
+      "parsed_at": "2026-12-22T21:07:16.292567",
       "raw": {
         "EPS(Rs.)": 38.75
       },
@@ -120,7 +120,7 @@
       "fy": "2077-78",
       "quarter": 3,
       "quarter_label": "Q3 77-78",
-      "parsed_at": "2026-12-16T16:46:48.208530",
+      "parsed_at": "2026-12-22T21:07:16.292538",
       "raw": {
         "Paid Up Capital": 9004821200.0,
         "Retained Earnings": 1110858810.0,
@@ -233,7 +233,7 @@
       "fy": "2077-78",
       "quarter": 4,
       "quarter_label": "Q4 77-78",
-      "parsed_at": "2026-12-16T16:46:48.208311",
+      "parsed_at": "2026-12-22T21:07:16.292291",
       "raw": {
         "Paid Up Capital": 9004821200.0,
         "Share Premium": 101560.0,
@@ -348,7 +348,7 @@
       "fy": "2078-79",
       "quarter": 1,
       "quarter_label": "Q1 78-79",
-      "parsed_at": "2026-12-16T16:46:48.208041",
+      "parsed_at": "2026-12-22T21:07:16.292003",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -400,7 +400,7 @@
       "fy": "2078-79",
       "quarter": 2,
       "quarter_label": "Q2 78-79",
-      "parsed_at": "2026-12-16T16:46:48.208024",
+      "parsed_at": "2026-12-22T21:07:16.291985",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -452,7 +452,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T16:46:48.207996",
+      "parsed_at": "2026-12-22T21:07:16.291950",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -500,5 +500,5 @@
       "sector": "Commercial Bank"
     }
   ],
-  "last_updated": "2026-12-16T16:46:48.410145"
+  "last_updated": "2026-12-22T21:07:16.503230"
 }

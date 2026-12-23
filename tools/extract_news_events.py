@@ -689,7 +689,8 @@ def action_for(event_type: str, fields: dict) -> tuple[str | None, str | None]:
 _GENERIC_NAME_WORDS = {"limited", "ltd", "ltd.", "company", "co.", "co", "public", "pvt", "private", "the"}
 _SUBSIDIARY_WORDS = {"capital", "investment", "foundation", "securities", "mutual", "fund", "80-20",
                      "microfinance", "merchant", "asset", "equity", "growth", "balanced", "ace"}
-_EXTRA_ALIASES = {"NTC": ["nepal telecom", "ntc"], "NICA": ["nic asia bank"], "NIMB": ["nimb bank"]}
+_EXTRA_ALIASES = {"NTC": ["nepal telecom", "ntc"], "NICA": ["nic asia bank"], "NIMB": ["nimb bank"],
+                  "NHDL": ["nepal hydro developer"]}
 
 
 def load_aliases(path: str = SYMBOL_MAP_PATH) -> dict[str, list[str]]:
@@ -778,6 +779,17 @@ def named_company(text: str, aliases: dict[str, list[str]]) -> str | None:
                 elif len(phrase) == best_len:
                     best.add(sym)
     return next(iter(best)) if len(best) == 1 else None
+
+
+def overlapping_ticker_owner(headline: str, symbol: str, aliases: dict[str, list[str]]) -> str | None:
+    """The company a headline really belongs to when it was filed under `symbol` only because
+    the ticker is part of a longer one (HDL in NHDL, SHL in MSHL). None in every other case:
+    an article may well be tagged to several companies, so a different name is not enough."""
+    symbol = symbol.upper()
+    if is_roundup(headline) or subject_matches(headline, symbol, aliases) is not False:
+        return None
+    other = named_company(headline, aliases)
+    return other if other and other != symbol and symbol in other else None
 
 
 _TICKER_RE = re.compile(r"\(([A-Z][A-Z0-9]{1,9})\)")

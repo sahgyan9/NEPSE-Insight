@@ -46,14 +46,14 @@
       "name": "Nepal Infrastructure Bank Limited"
     },
     {
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-22",
       "reported_quarter": "2083-84-Q1",
       "fiscal_year": "2083-84",
       "quarter": 1,
       "sector": "Investment",
-      "ltp_at_capture": 241.0,
-      "pe_ratio": 77.6,
-      "pb_ratio": 2.13,
+      "ltp_at_capture": 238.5,
+      "pe_ratio": 77.44,
+      "pb_ratio": 2.12,
       "graham_number": 88.25,
       "discount_from_graham": 1.3955,
       "eps_reported": 3.08,
@@ -71,7 +71,7 @@
       "promoter_holding": 60.0,
       "public_float": 40.0,
       "week52_high": 295.0,
-      "week52_low": 239.0,
+      "week52_low": 237.7,
       "sector_rankings": {
         "pe_vs_sector": 1,
         "pb_vs_sector": 1,

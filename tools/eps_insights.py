@@ -32,6 +32,7 @@ PE_MIN, PE_MAX = 0.0, 500.0      # P/E outside this range is a loss or a near-ze
 MIN_SECTOR_PEERS = 3             # a median of fewer than 3 companies says little
 HISTORY_QUARTERS = 8             # two years of TTM EPS for the trend
 DEFAULT_FACE_VALUE = 100.0       # NEPSE shares have a face value of Rs 100
+SHARE_COUNT_OFF = 50.0           # a share count this many times off paid-up capital / 100 is a unit error
 
 SEVERITY_ORDER = {"high": 0, "medium": 1, "low": 2, "info": 3}
 
@@ -56,11 +57,17 @@ def index_quarters(quarters):
 
 
 def ytd(q):
-    """Year-to-date net profit of a quarter record, or None."""
+    """Net profit since the fiscal year began, or None. A report with zero profit and no share
+    count is an empty record from the source (STC Q1 83-84), not a company that earned nothing."""
     if not q:
         return None
-    v = (q.get("raw") or {}).get("Net Profit")
-    return float(v) if isinstance(v, (int, float)) else None
+    raw = q.get("raw") or {}
+    v = raw.get("Net Profit")
+    if not isinstance(v, (int, float)):
+        return None
+    if v == 0 and not raw.get("Number of Shares"):
+        return None
+    return float(v)
 
 
 def ttm_profit(index, q):
@@ -84,11 +91,16 @@ def shares_for(q, fund_shares=None):
     fundamentals sharesOutstanding."""
     raw = q.get("raw") or {}
     n = raw.get("Number of Shares")
-    if isinstance(n, (int, float)) and n > 0:
-        return float(n)
     cap = raw.get("Paid Up Capital")
-    if isinstance(cap, (int, float)) and cap > 0:
-        return float(cap) / DEFAULT_FACE_VALUE
+    by_capital = float(cap) / DEFAULT_FACE_VALUE if isinstance(cap, (int, float)) and cap > 0 else None
+    if isinstance(n, (int, float)) and n > 0:
+        # Some reports give the count in thousands, or a thousand times too high (SMHL, KKHC
+        # Q1 83-84). A face value of Rs 10 or 50 (SHL, HATHY) is a real, smaller difference.
+        if by_capital and not 1 / SHARE_COUNT_OFF < n / by_capital < SHARE_COUNT_OFF:
+            return by_capital
+        return float(n)
+    if by_capital:
+        return by_capital
     if isinstance(fund_shares, (int, float)) and fund_shares > 0:
         return float(fund_shares)
     return None

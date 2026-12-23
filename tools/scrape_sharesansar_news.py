@@ -28,6 +28,9 @@ from datetime import datetime, timedelta
 import httpx
 from bs4 import BeautifulSoup
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from extract_news_events import load_aliases, overlapping_ticker_owner  # noqa: E402
+
 DB_PATH = os.path.join(os.path.dirname(os.path.dirname(__file__)), "db", "news.json")
 
 COMPANY_PAGE_URL = "https://www.sharesansar.com/company/{symbol}"
@@ -139,6 +142,13 @@ def fetch_company_news(symbol: str, pages: int = 1) -> list[dict]:
     return parse_company_news_rows(payload.get("data", []))
 
 
+def drop_misfiled(symbol: str, items: list[dict], aliases: dict[str, list[str]] | None = None) -> list[dict]:
+    """Remove articles about a company whose ticker only contains this one. Merging keeps old
+    items, so without this the ones saved by the former substring search never leave."""
+    aliases = load_aliases() if aliases is None else aliases
+    return [i for i in items if not overlapping_ticker_owner(i.get("headline", ""), symbol, aliases)]
+
+
 def scrape_news(symbol: str, pages: int = 1, replace: bool = False):
     symbol = symbol.upper()
     print(f"Fetching news for {symbol} from ShareSansar...")
@@ -157,7 +167,7 @@ def scrape_news(symbol: str, pages: int = 1, replace: bool = False):
         db = {}
 
     existing_items = [] if replace else db.get(symbol, [])
-    combined = new_items if replace else (existing_items + new_items)
+    combined = drop_misfiled(symbol, new_items if replace else (existing_items + new_items))
     for item in combined:  # one date format for every stored item
         item["date"] = normalize_date(item.get("date", ""), item.get("link", ""))
 

@@ -8,7 +8,7 @@
       "fy": "2071-72",
       "quarter": 4,
       "quarter_label": "Q4 71-72",
-      "parsed_at": "2026-12-16T16:23:27.546225",
+      "parsed_at": "2026-12-22T20:44:30.670242",
       "raw": {
         "EPS(Rs.)": 27.89
       },
@@ -64,7 +64,7 @@
       "fy": "2072-73",
       "quarter": 1,
       "quarter_label": "Q1 72-73",
-      "parsed_at": "2026-12-16T16:23:27.546198",
+      "parsed_at": "2026-12-22T20:44:30.670216",
       "raw": {
         "Paid Up Capital": 248625000.0,
         "Reserves": 158005210.0,
@@ -167,7 +167,7 @@
       "fy": "2072-73",
       "quarter": 2,
       "quarter_label": "Q2 72-73",
-      "parsed_at": "2026-12-16T16:23:27.546032",
+      "parsed_at": "2026-12-22T20:44:30.670068",
       "raw": {
         "Paid Up Capital": 310781000.0,
         "Reserves": 112713600.0,
@@ -270,7 +270,7 @@
       "fy": "2072-73",
       "quarter": 3,
       "quarter_label": "Q3 72-73",
-      "parsed_at": "2026-12-16T16:23:27.545865",
+      "parsed_at": "2026-12-22T20:44:30.669911",
       "raw": {
         "Paid Up Capital": 310781000.0,
         "Reserves": 140659210.0,
@@ -373,7 +373,7 @@
       "fy": "2072-73",
       "quarter": 4,
       "quarter_label": "Q4 72-73",
-      "parsed_at": "2026-12-16T16:23:27.545692",
+      "parsed_at": "2026-12-22T20:44:30.669768",
       "raw": {
         "Paid Up Capital": 310781000.0,
         "Reserves": 218076610.0,
@@ -479,7 +479,7 @@
       "fy": "2073-74",
       "quarter": 1,
       "quarter_label": "Q1 73-74",
-      "parsed_at": "2026-12-16T16:23:27.545527",
+      "parsed_at": "2026-12-22T20:44:30.669618",
       "raw": {
         "Paid Up Capital": 310781000.0,
         "Reserves": 245299140.0,
@@ -607,7 +607,7 @@
       "fy": "2073-74",
       "quarter": 2,
       "quarter_label": "Q2 73-74",
-      "parsed_at": "2026-12-16T16:23:27.545359",
+      "parsed_at": "2026-12-22T20:44:30.669471",
       "raw": {
         "Paid Up Capital": 341859100.0,
         "Reserves": 175373300.0,
@@ -735,7 +735,7 @@
       "fy": "2073-74",
       "quarter": 3,
       "quarter_label": "Q3 73-74",
-      "parsed_at": "2026-12-16T16:23:27.545192",
+      "parsed_at": "2026-12-22T20:44:30.669333",
       "raw": {
         "Paid Up Capital": 341859100.0,
         "Reserves": 212035240.0,
@@ -863,7 +863,7 @@
       "fy": "2073-74",
       "quarter": 4,
       "quarter_label": "Q4 73-74",
-      "parsed_at": "2026-12-16T16:23:27.545022",
+      "parsed_at": "2026-12-22T20:44:30.669181",
       "raw": {
         "Paid Up Capital": 341859100.0,
         "Reserves": 294903960.0,
@@ -991,7 +991,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T16:23:27.544858",
+      "parsed_at": "2026-12-22T20:44:30.669031",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": 62036520.0,
@@ -1129,7 +1129,7 @@
       "fy": "2078-79",
       "quarter": 4,
       "quarter_label": "Q4 78-79",
-      "parsed_at": "2026-12-16T16:23:27.544648",
+      "parsed_at": "2026-12-22T20:44:30.668834",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": 47901650.0,
@@ -1267,7 +1267,7 @@
       "fy": "2079-80",
       "quarter": 1,
       "quarter_label": "Q1 79-80",
-      "parsed_at": "2026-12-16T16:23:27.544437",
+      "parsed_at": "2026-12-22T20:44:30.668643",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": 35189380.0,
@@ -1405,7 +1405,7 @@
       "fy": "2079-80",
       "quarter": 2,
       "quarter_label": "Q2 79-80",
-      "parsed_at": "2026-12-16T16:23:27.544232",
+      "parsed_at": "2026-12-22T20:44:30.668451",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": 49781840.0,
@@ -1543,7 +1543,7 @@
       "fy": "2079-80",
       "quarter": 3,
       "quarter_label": "Q3 79-80",
-      "parsed_at": "2026-12-16T16:23:27.544027",
+      "parsed_at": "2026-12-22T20:44:30.668252",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": -195550750.0,
@@ -1686,7 +1686,7 @@
       "fy": "2079-80",
       "quarter": 4,
       "quarter_label": "Q4 79-80",
-      "parsed_at": "2026-12-16T16:23:27.543817",
+      "parsed_at": "2026-12-22T20:44:30.667964",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": -209421440.0,
@@ -1829,7 +1829,7 @@
       "fy": "2080-81",
       "quarter": 1,
       "quarter_label": "Q1 80-81",
-      "parsed_at": "2026-12-16T16:23:27.543611",
+      "parsed_at": "2026-12-22T20:44:30.667617",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": -348731740.0,
@@ -1972,7 +1972,7 @@
       "fy": "2080-81",
       "quarter": 2,
       "quarter_label": "Q2 80-81",
-      "parsed_at": "2026-12-16T16:23:27.543405",
+      "parsed_at": "2026-12-22T20:44:30.667408",
       "raw": {
         "Paid Up Capital": 690472900.0,
         "Retained Earnings": -347182150.0,
@@ -2115,7 +2115,7 @@
       "fy": "2080-81",
       "quarter": 3,
       "quarter_label": "Q3 80-81",
-      "parsed_at": "2026-12-16T16:23:27.543196",
+      "parsed_at": "2026-12-22T20:44:30.667215",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": -457798970.0,
@@ -2258,7 +2258,7 @@
       "fy": "2080-81",
       "quarter": 4,
       "quarter_label": "Q4 80-81",
-      "parsed_at": "2026-12-16T16:23:27.542985",
+      "parsed_at": "2026-12-22T20:44:30.667022",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": -721895860.0,
@@ -2401,7 +2401,7 @@
       "fy": "2081-82",
       "quarter": 1,
       "quarter_label": "Q1 81-82",
-      "parsed_at": "2026-12-16T16:23:27.542780",
+      "parsed_at": "2026-12-22T20:44:30.666823",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": -652561980.0,
@@ -2544,7 +2544,7 @@
       "fy": "2081-82",
       "quarter": 2,
       "quarter_label": "Q2 81-82",
-      "parsed_at": "2026-12-16T16:23:27.790751",
+      "parsed_at": "2026-12-22T20:44:30.820341",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Retained Earnings": -969865700.0,
@@ -2689,7 +2689,7 @@
       "fy": "2081-82",
       "quarter": 3,
       "quarter_label": "Q3 81-82",
-      "parsed_at": "2026-12-16T16:23:27.790740",
+      "parsed_at": "2026-12-22T20:44:30.820320",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Share Premium": 0.0,
@@ -2838,7 +2838,7 @@
       "fy": "2081-82",
       "quarter": 4,
       "quarter_label": "Q4 81-82",
-      "parsed_at": "2026-12-16T16:23:27.790729",
+      "parsed_at": "2026-12-22T20:44:30.820295",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Share Premium": 0.0,
@@ -2987,7 +2987,7 @@
       "fy": "2082-83",
       "quarter": 1,
       "quarter_label": "Q1 82-83",
-      "parsed_at": "2026-12-16T16:23:27.790717",
+      "parsed_at": "2026-12-22T20:44:30.820273",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Share Premium": 0.0,
@@ -3137,7 +3137,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T16:23:27.790705",
+      "parsed_at": "2026-12-22T20:44:30.820252",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Share Premium": 0.0,
@@ -3289,7 +3289,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T16:23:27.790693",
+      "parsed_at": "2026-12-22T20:44:30.820230",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Share Premium": 0.0,
@@ -3441,7 +3441,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T16:23:27.790681",
+      "parsed_at": "2026-12-22T20:44:30.820207",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Share Premium": 0.0,
@@ -3593,7 +3593,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T16:23:27.790663",
+      "parsed_at": "2026-12-22T20:44:30.820173",
       "raw": {
         "Paid Up Capital": 690472800.0,
         "Share Premium": 0.0,
@@ -3747,5 +3747,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-16T16:23:29.560976"
+  "last_updated": "2026-12-22T20:44:33.309735"
 }

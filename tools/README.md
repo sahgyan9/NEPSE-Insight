@@ -8,6 +8,7 @@ Deterministic Python scripts and tests powering the NEPSE Portfolio Insight pipe
 - `test_nepse_mcp_server.py` — Protocol and tool integration tests for `nepse_mcp_server.py`.
 - `portfolio_common.py`, `portfolio_health.py`, `portfolio_risk.py`, `optimize_portfolio.py`, `realized_gains.py`, `sip_summary.py` — Portfolio analytics, risk, valuation, realized CGT, and SIP XIRR engines.
 - `score_sector_leaders.py`, `backtest_sector_leaders.py`, `forward_test_sector_leaders.py` — Frozen research-grade sector-leader scoring and validation scripts.
+- `sensitivity_phase2_inputs.py` — Exploratory, not pre-registered: how much the Phase 2 backtest depends on the signal-day price basis (adjusted vs quoted) and on the EPS definition. Reads data and frozen code from fixed git commits; writes `.tmp/sens_phase2/report.md` and `results.json`. Run: `.venv\Scripts\python.exe tools/sensitivity_phase2_inputs.py`.
 - `score_sector_leaders_v4.py`, `live_sector_leaders.py`, `test_score_sector_leaders_v4.py`, `test_live_sector_leaders.py` — v4 sector-leader scorer (BFI efficiency/cost of funds/distributable capacity, capital-heavy operating margin/current ratio/fixed-asset turnover/equity multiplier, insurance combined ratio/investment yield, 20-session median liquidity), live `db/quarterly_top_performers.json` Top-5 exporter, and unit tests.
 - `today_recommendations.py`, `test_today_recommendations.py` — Deterministic local-DB recommendation & verdict engine (`BUY`/`TACTICAL`/`WATCH`/`AVOID`, risk flags, FY `082-083` dividend/book-closure warnings, 10-kitta deployment plans) plus daily snapshot history store (`db/recommendation_history.json`) and live price-change enrichment backing `GET /api/recommendations` and `GET /api/recommendations/history`, with unit & Flask integration tests.
 - `eps_insights.py`, `compute_derived_metrics.py`, `recompute_valuation_ratios.py` — True TTM EPS, liquidity/solvency/efficiency/cash-flow derived ratios, and valuation ratio recalculation tools.
@@ -43,5 +44,6 @@ Deterministic Python scripts and tests powering the NEPSE Portfolio Insight pipe
 - Run core backend tests with:
 
 ```bash
+# One run at a time: some tests write to db/ and put it back (tools/conftest.py refuses a second run)
 python -m pytest tools/test_data_integrity.py tools/test_financial_math.py tools/test_right_shares.py -q
 ```

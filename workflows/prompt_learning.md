@@ -35,6 +35,16 @@ Open `prompt_learnings.md` and append the general rule under the appropriate cat
 ### 5. Load Learnings in Future Tasks
 At the start of every new task or session, read `prompt_learnings.md` and integrate active rules directly into your thinking and planning.
 
+## Standing Rules
+
+`prompt_learnings.md` is ignored by git, so it exists only on Gyan's PC. Rules that must reach every copy of this repository are kept here as well.
+
+- **Never run the test suite twice at once, or on live data when a copy will do.** On 2026-12-22 two overlapping pytest runs shared one backup folder and deleted `db/portfolio.json` and five other real files. `tools/conftest.py` now stops a second run with exit code 3, keeps the originals in memory and on disk, and removes a file only if it was absent at the start. To test in parallel, or while a harvest is running, copy `tools`, `db`, `docs`, `src` and the root `*.py` files to one temporary folder per run. Delete the copies afterwards: they hold private holdings.
+- **Recalculate valuation when loading.** Never rank or show `computed.pe_ratio`, `pb_ratio`, `eps_ttm` or `net_profit_ttm` from `db/quarterly` as they are. The source site worked them out at an older price, and for about 15 companies its 12-month profit contradicts the company's own reports. Use `live_sector_leaders.refresh_valuation`. The frozen scorer and the backtest do not use it.
+- **A passed book closure date means the dividend is closed.** HamroShare's status can stay at 0 or -1 for weeks after the date. Use the date, and take a missing one from `db/news_events.json`.
+- **A ticker can sit inside a longer one** (HDL in NHDL, SHL in MSHL). Match companies by exact ticker or name, never by substring.
+- **Tests must not depend on today's date or on figures a harvest replaces.** Build the case inside the test, with dates relative to today. A test on real data checks a rule that always holds, not one value.
+
 ## Best Practices
 - **Conciseness:** Keep rules in `prompt_learnings.md` bulleted, brief, and highly actionable.
 - **Scope:** Only promote rules to the master log that are likely to apply to future tasks. Keep specific local rules in the individual history file.

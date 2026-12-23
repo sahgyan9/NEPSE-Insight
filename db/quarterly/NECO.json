@@ -8,7 +8,7 @@
       "fy": "2081-82",
       "quarter": 2,
       "quarter_label": "Q2 81-82",
-      "parsed_at": "2026-12-16T16:52:33.685062",
+      "parsed_at": "2026-12-22T21:12:48.031511",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -97,7 +97,7 @@
       "fy": "2081-82",
       "quarter": 3,
       "quarter_label": "Q3 81-82",
-      "parsed_at": "2026-12-16T16:52:33.685048",
+      "parsed_at": "2026-12-22T21:12:48.031467",
       "raw": {
         "Paid Up Capital": 2012360620.0,
         "Reserves and Surplus": 3211955470.0,
@@ -208,7 +208,7 @@
       "fy": "2081-82",
       "quarter": 4,
       "quarter_label": "Q4 81-82",
-      "parsed_at": "2026-12-16T16:52:33.685033",
+      "parsed_at": "2026-12-22T21:12:48.031422",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -297,7 +297,7 @@
       "fy": "2082-83",
       "quarter": 1,
       "quarter_label": "Q1 82-83",
-      "parsed_at": "2026-12-16T16:52:33.685020",
+      "parsed_at": "2026-12-22T21:12:48.031379",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -385,7 +385,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T16:52:33.685007",
+      "parsed_at": "2026-12-22T21:12:48.031334",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -474,7 +474,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T16:52:33.684994",
+      "parsed_at": "2026-12-22T21:12:48.031291",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -563,7 +563,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T16:52:33.684979",
+      "parsed_at": "2026-12-22T21:12:48.031245",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -652,7 +652,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T16:52:33.684959",
+      "parsed_at": "2026-12-22T21:12:48.031186",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -736,5 +736,5 @@
       "sector": "Non-Life Insurance"
     }
   ],
-  "last_updated": "2026-12-16T16:52:33.685691"
+  "last_updated": "2026-12-22T21:12:48.033056"
 }

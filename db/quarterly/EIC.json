@@ -8,7 +8,7 @@
       "fy": "2071-72",
       "quarter": 4,
       "quarter_label": "Q4 71-72",
-      "parsed_at": "2026-12-16T16:02:15.367681",
+      "parsed_at": "2026-12-22T20:23:18.115067",
       "raw": {
         "EPS(Rs.)": 42.63
       },
@@ -64,7 +64,7 @@
       "fy": "2072-73",
       "quarter": 1,
       "quarter_label": "Q1 72-73",
-      "parsed_at": "2026-12-16T16:02:15.367655",
+      "parsed_at": "2026-12-22T20:23:18.115046",
       "raw": {
         "Paid Up Capital": 101250000.0,
         "Reserves and Surplus": 144128000.0,
@@ -172,7 +172,7 @@
       "fy": "2072-73",
       "quarter": 2,
       "quarter_label": "Q2 72-73",
-      "parsed_at": "2026-12-16T16:02:15.367452",
+      "parsed_at": "2026-12-22T20:23:18.114885",
       "raw": {
         "Paid Up Capital": 101250000.0,
         "Reserves and Surplus": 151743000.0,
@@ -280,7 +280,7 @@
       "fy": "2072-73",
       "quarter": 3,
       "quarter_label": "Q3 72-73",
-      "parsed_at": "2026-12-16T16:02:15.367246",
+      "parsed_at": "2026-12-22T20:23:18.114723",
       "raw": {
         "Paid Up Capital": 101250000.0,
         "Reserves and Surplus": 154199000.0,
@@ -388,7 +388,7 @@
       "fy": "2072-73",
       "quarter": 4,
       "quarter_label": "Q4 72-73",
-      "parsed_at": "2026-12-16T16:02:15.367036",
+      "parsed_at": "2026-12-22T20:23:18.114565",
       "raw": {
         "Paid Up Capital": 101250000.0,
         "Reserves and Surplus": 170737000.0,
@@ -499,7 +499,7 @@
       "fy": "2073-74",
       "quarter": 1,
       "quarter_label": "Q1 73-74",
-      "parsed_at": "2026-12-16T16:02:15.366831",
+      "parsed_at": "2026-12-22T20:23:18.114401",
       "raw": {
         "Paid Up Capital": 101250000.0,
         "Reserves and Surplus": 121396000.0,
@@ -637,7 +637,7 @@
       "fy": "2073-74",
       "quarter": 2,
       "quarter_label": "Q2 73-74",
-      "parsed_at": "2026-12-16T16:02:15.366622",
+      "parsed_at": "2026-12-22T20:23:18.114234",
       "raw": {
         "Paid Up Capital": 101250000.0,
         "Reserves and Surplus": 142099000.0,
@@ -775,7 +775,7 @@
       "fy": "2073-74",
       "quarter": 3,
       "quarter_label": "Q3 73-74",
-      "parsed_at": "2026-12-16T16:02:15.366407",
+      "parsed_at": "2026-12-22T20:23:18.114068",
       "raw": {
         "Paid Up Capital": 101250000.0,
         "Reserves and Surplus": 110649000.0,
@@ -913,7 +913,7 @@
       "fy": "2073-74",
       "quarter": 4,
       "quarter_label": "Q4 73-74",
-      "parsed_at": "2026-12-16T16:02:15.366194",
+      "parsed_at": "2026-12-22T20:23:18.113896",
       "raw": {
         "Paid Up Capital": 121500000.0,
         "Reserves and Surplus": 114877000.0,
@@ -1051,7 +1051,7 @@
       "fy": "2077-78",
       "quarter": 3,
       "quarter_label": "Q3 77-78",
-      "parsed_at": "2026-12-16T16:02:15.365967",
+      "parsed_at": "2026-12-22T20:23:18.113728",
       "raw": {
         "Paid Up Capital": 1095930000.0,
         "Reserves and Surplus": 348718000.0,
@@ -1187,7 +1187,7 @@
       "fy": "2077-78",
       "quarter": 4,
       "quarter_label": "Q4 77-78",
-      "parsed_at": "2026-12-16T16:02:15.365747",
+      "parsed_at": "2026-12-22T20:23:18.113560",
       "raw": {
         "Paid Up Capital": 1183604000.0,
         "Reserves and Surplus": 383376000.0,
@@ -1323,7 +1323,7 @@
       "fy": "2078-79",
       "quarter": 1,
       "quarter_label": "Q1 78-79",
-      "parsed_at": "2026-12-16T16:02:15.365494",
+      "parsed_at": "2026-12-22T20:23:18.113361",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -1375,7 +1375,7 @@
       "fy": "2078-79",
       "quarter": 2,
       "quarter_label": "Q2 78-79",
-      "parsed_at": "2026-12-16T16:02:15.365477",
+      "parsed_at": "2026-12-22T20:23:18.113349",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -1427,7 +1427,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T16:02:15.365447",
+      "parsed_at": "2026-12-22T20:23:18.113328",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -1475,5 +1475,5 @@
       "sector": "Non-Life Insurance"
     }
   ],
-  "last_updated": "2026-12-16T16:02:15.598107"
+  "last_updated": "2026-12-22T20:23:18.313781"
 }

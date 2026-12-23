@@ -91,7 +91,7 @@
       "reported_quarter": "2083-84-Q1",
       "fiscal_year": "2083-84",
       "quarter": 1,
-      "ltp_at_capture": 366.1,
+      "ltp_at_capture": 367.0,
       "pe_ratio": 30.63,
       "pb_ratio": 3.1,
       "eps_ttm": 11.98,
@@ -105,7 +105,7 @@
       "week52_high": 430.0,
       "week52_low": 353.0,
       "trade_turnover": null,
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-22",
       "sector": "Life Insurance",
       "name": "Sanima Reliance Life Insurance Limited",
       "net_margin_ttm": 5.76

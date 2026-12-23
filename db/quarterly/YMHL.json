@@ -8,7 +8,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T17:57:06.480342",
+      "parsed_at": "2026-12-22T22:15:49.478522",
       "raw": {
         "Paid Up Capital": 700000000.0,
         "Reserve and Surplus": -34426580.0,
@@ -96,5 +96,5 @@
       "sector": "Hydropower"
     }
   ],
-  "last_updated": "2026-12-16T17:57:08.108624"
+  "last_updated": "2026-12-22T22:15:51.469688"
 }

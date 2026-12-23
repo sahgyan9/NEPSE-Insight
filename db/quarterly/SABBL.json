@@ -8,7 +8,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T17:22:03.885332",
+      "parsed_at": "2026-12-22T21:42:36.018412",
       "raw": {
         "Paid Up Capital": 522388000.0,
         "Retained Earnings": -9133970.0,
@@ -139,7 +139,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T17:22:03.885320",
+      "parsed_at": "2026-12-22T21:42:36.018400",
       "raw": {
         "Paid Up Capital": 522388000.0,
         "Retained Earnings": -10561720.0,
@@ -271,7 +271,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T17:22:03.885301",
+      "parsed_at": "2026-12-22T21:42:36.018381",
       "raw": {
         "Paid Up Capital": 522388000.0,
         "Retained Earnings": -27989660.0,
@@ -405,5 +405,5 @@
       "sector": "Development Bank"
     }
   ],
-  "last_updated": "2026-12-16T17:22:05.770533"
+  "last_updated": "2026-12-22T21:42:44.513284"
 }

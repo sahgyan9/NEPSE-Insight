@@ -70,6 +70,20 @@ def run(tmp_path, quarters, symbol="AAA", sector="Commercial Bank", qty=10, cost
                              price_fn=lambda s: prices.get(s, (None, None)))
 
 
+def test_share_count_with_a_unit_error_uses_paid_up_capital():
+    record = lambda n, cap: {"raw": {"Number of Shares": n, "Paid Up Capital": cap}}
+    assert ei.shares_for(record(26_625.0, 2_662_540_000.0)) == 26_625_400.0            # SMHL: in thousands
+    assert ei.shares_for(record(9_314_286_000.0, 931_428_600.0)) == 9_314_286.0        # KKHC: 1,000 times too many
+    assert ei.shares_for(record(117_515_254.0, 1_175_152_500.0)) == 117_515_254.0      # SHL: face value Rs 10
+    assert ei.shares_for(record(31_711_680.0, 1_585_584_000.0)) == 31_711_680.0        # HATHY: half of face value
+
+
+def test_empty_report_is_not_a_zero_profit():
+    empty = {"raw": {"Net Profit": 0.0, "Number of Shares": 0.0}}
+    assert ei.ytd(empty) is None
+    assert ei.ytd({"raw": {"Net Profit": 0.0, "Number of Shares": 1000.0}}) == 0.0
+
+
 def test_loss_has_no_pe_and_loss_flag(tmp_path):
     qs = [q("2082-83", 4, -5000)]
     res = run(tmp_path, qs)
@@ -273,7 +287,8 @@ def test_every_eps_code_has_templates_in_both_languages():
 
 
 def test_real_data_anchors():
-    """Reads the real quarterly files read-only."""
+    """Reads the real quarterly files read-only. Only figures worked out from the companies' reports
+    are fixed here: the source site's own eps_ttm changes when the data is harvested again."""
     fundamentals = pc.load_json(os.path.join(pc.DB_DIR, "fundamentals.json")) or {}
 
     def at(sym, label):
@@ -284,10 +299,10 @@ def test_real_data_anchors():
         return row, ei.ttm_eps_for(ei.index_quarters(qs), row, fs)
 
     row, eps = at("SGHC", "Q1 83-84")
-    assert round(eps, 2) == 13.58 and round(row["computed"]["eps_ttm"], 2) == 34.22
+    assert round(eps, 2) == 13.58
     row, eps = at("NABIL", "Q1 83-84")
     assert round(eps, 2) == 26.05 and ei.shares_for(row) == 334_098_470
     row, eps = at("NIMB", "Q1 83-84")
-    assert round(eps, 2) == 8.05 and round(row["computed"]["eps_ttm"], 2) == 0.53
+    assert round(eps, 2) == 8.05
     row, eps = at("HRL", "Q4 82-83")
     assert round(eps, 2) == -21.50

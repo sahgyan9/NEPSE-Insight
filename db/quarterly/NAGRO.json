@@ -8,7 +8,7 @@
       "fy": "2076-77",
       "quarter": 4,
       "quarter_label": "Q4 76-77",
-      "parsed_at": "2026-12-16T16:46:22.591241",
+      "parsed_at": "2026-12-22T21:06:51.398769",
       "raw": {
         "Paid Up Capital": 57244470.0,
         "Reserve and Surplus": 21112370.0,
@@ -106,7 +106,7 @@
       "fy": "2077-78",
       "quarter": 1,
       "quarter_label": "Q1 77-78",
-      "parsed_at": "2026-12-16T16:46:22.591045",
+      "parsed_at": "2026-12-22T21:06:51.398571",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -158,7 +158,7 @@
       "fy": "2077-78",
       "quarter": 2,
       "quarter_label": "Q2 77-78",
-      "parsed_at": "2026-12-16T16:46:22.591030",
+      "parsed_at": "2026-12-22T21:06:51.398556",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -210,7 +210,7 @@
       "fy": "2077-78",
       "quarter": 3,
       "quarter_label": "Q3 77-78",
-      "parsed_at": "2026-12-16T16:46:22.591013",
+      "parsed_at": "2026-12-22T21:06:51.398541",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -262,7 +262,7 @@
       "fy": "2077-78",
       "quarter": 4,
       "quarter_label": "Q4 77-78",
-      "parsed_at": "2026-12-16T16:46:22.590985",
+      "parsed_at": "2026-12-22T21:06:51.398511",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -310,5 +310,5 @@
       "sector": "Microfinance"
     }
   ],
-  "last_updated": "2026-12-16T16:46:22.815501"
+  "last_updated": "2026-12-22T21:06:51.597118"
 }

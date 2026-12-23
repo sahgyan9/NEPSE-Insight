@@ -8,7 +8,7 @@
       "fy": "2080-81",
       "quarter": 1,
       "quarter_label": "Q1 80-81",
-      "parsed_at": "2026-12-16T17:13:31.361336",
+      "parsed_at": "2026-12-22T21:34:15.042001",
       "raw": {
         "Paid Up Capital": 4296000000.0,
         "Reserves and Surplus": 616500130.0,
@@ -109,7 +109,7 @@
       "fy": "2080-81",
       "quarter": 2,
       "quarter_label": "Q2 80-81",
-      "parsed_at": "2026-12-16T17:13:31.361152",
+      "parsed_at": "2026-12-22T21:34:15.041815",
       "raw": {
         "Paid Up Capital": 4296000000.0,
         "Reserves and Surplus": 687965690.0,
@@ -215,7 +215,7 @@
       "fy": "2080-81",
       "quarter": 3,
       "quarter_label": "Q3 80-81",
-      "parsed_at": "2026-12-16T17:13:31.360945",
+      "parsed_at": "2026-12-22T21:34:15.041613",
       "raw": {
         "Paid Up Capital": 4296000000.0,
         "Reserves and Surplus": 774912340.0,
@@ -319,7 +319,7 @@
       "fy": "2080-81",
       "quarter": 4,
       "quarter_label": "Q4 80-81",
-      "parsed_at": "2026-12-16T17:13:31.360753",
+      "parsed_at": "2026-12-22T21:34:15.041417",
       "raw": {
         "Paid Up Capital": 4296000000.0,
         "Reserves and Surplus": 975453070.0,
@@ -423,7 +423,7 @@
       "fy": "2081-82",
       "quarter": 1,
       "quarter_label": "Q1 81-82",
-      "parsed_at": "2026-12-16T17:13:31.360557",
+      "parsed_at": "2026-12-22T21:34:15.041219",
       "raw": {
         "Paid Up Capital": 4725600000.0,
         "Reserves and Surplus": 641906070.0,
@@ -551,7 +551,7 @@
       "fy": "2081-82",
       "quarter": 2,
       "quarter_label": "Q2 81-82",
-      "parsed_at": "2026-12-16T17:13:31.527058",
+      "parsed_at": "2026-12-22T21:34:15.194982",
       "raw": {
         "Paid Up Capital": 4725600000.0,
         "Reserves and Surplus": 709200630.0,
@@ -692,7 +692,7 @@
       "fy": "2081-82",
       "quarter": 3,
       "quarter_label": "Q3 81-82",
-      "parsed_at": "2026-12-16T17:13:31.527045",
+      "parsed_at": "2026-12-22T21:34:15.194960",
       "raw": {
         "Paid Up Capital": 4725600000.0,
         "Reserves and Surplus": 813924280.0,
@@ -833,7 +833,7 @@
       "fy": "2081-82",
       "quarter": 4,
       "quarter_label": "Q4 81-82",
-      "parsed_at": "2026-12-16T17:13:31.527032",
+      "parsed_at": "2026-12-22T21:34:15.194936",
       "raw": {
         "Paid Up Capital": 5103648000.0,
         "Reserves and Surplus": 533536460.0,
@@ -974,7 +974,7 @@
       "fy": "2082-83",
       "quarter": 1,
       "quarter_label": "Q1 82-83",
-      "parsed_at": "2026-12-16T17:13:31.527019",
+      "parsed_at": "2026-12-22T21:34:15.194914",
       "raw": {
         "Paid Up Capital": 5103648000.0,
         "Reserves and Surplus": 604116910.0,
@@ -1115,7 +1115,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T17:13:31.527005",
+      "parsed_at": "2026-12-22T21:34:15.194892",
       "raw": {
         "Paid Up Capital": 5307793920.0,
         "Reserves and Surplus": 237405820.0,
@@ -1259,7 +1259,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T17:13:31.526990",
+      "parsed_at": "2026-12-22T21:34:15.194864",
       "raw": {
         "Paid Up Capital": 5307793920.0,
         "Reserves and Surplus": 670265640.0,
@@ -1403,7 +1403,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T17:13:31.526975",
+      "parsed_at": "2026-12-22T21:34:15.194840",
       "raw": {
         "Paid Up Capital": 5307793920.0,
         "Reserves and Surplus": 711985570.0,
@@ -1547,7 +1547,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T17:13:31.526955",
+      "parsed_at": "2026-12-22T21:34:15.194807",
       "raw": {
         "Paid Up Capital": 5307793920.0,
         "Reserves and Surplus": 893130990.0,
@@ -1686,5 +1686,5 @@
       "sector": "Life Insurance"
     }
   ],
-  "last_updated": "2026-12-16T17:13:33.084790"
+  "last_updated": "2026-12-22T21:34:18.045655"
 }

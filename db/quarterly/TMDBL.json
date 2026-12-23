@@ -8,7 +8,7 @@
       "fy": "2075-76",
       "quarter": 4,
       "quarter_label": "Q4 75-76",
-      "parsed_at": "2026-12-16T17:47:20.271075",
+      "parsed_at": "2026-12-22T22:06:47.953798",
       "raw": {
         "Paid Up Capital": 1144168000.0,
         "Reserves": 177674000.0,
@@ -104,7 +104,7 @@
       "fy": "2076-77",
       "quarter": 1,
       "quarter_label": "Q1 76-77",
-      "parsed_at": "2026-12-16T17:47:20.270917",
+      "parsed_at": "2026-12-22T22:06:47.953661",
       "raw": {
         "Paid Up Capital": 1144168130.0,
         "Reserves": 193446730.0,
@@ -200,7 +200,7 @@
       "fy": "2076-77",
       "quarter": 2,
       "quarter_label": "Q2 76-77",
-      "parsed_at": "2026-12-16T17:47:20.270756",
+      "parsed_at": "2026-12-22T22:06:47.953518",
       "raw": {
         "Paid Up Capital": 1675827000.0,
         "Reserves": 194556000.0,
@@ -296,7 +296,7 @@
       "fy": "2076-77",
       "quarter": 3,
       "quarter_label": "Q3 76-77",
-      "parsed_at": "2026-12-16T17:47:20.270593",
+      "parsed_at": "2026-12-22T22:06:47.953374",
       "raw": {
         "Paid Up Capital": 1675827000.0,
         "Reserves": 187302000.0,
@@ -392,7 +392,7 @@
       "fy": "2076-77",
       "quarter": 4,
       "quarter_label": "Q4 76-77",
-      "parsed_at": "2026-12-16T17:47:20.270416",
+      "parsed_at": "2026-12-22T22:06:47.953228",
       "raw": {
         "Paid Up Capital": 1813127000.0,
         "Reserves": 294218000.0,
@@ -510,7 +510,7 @@
       "fy": "2077-78",
       "quarter": 1,
       "quarter_label": "Q1 77-78",
-      "parsed_at": "2026-12-16T17:47:20.270195",
+      "parsed_at": "2026-12-22T22:06:47.953046",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -562,7 +562,7 @@
       "fy": "2077-78",
       "quarter": 2,
       "quarter_label": "Q2 77-78",
-      "parsed_at": "2026-12-16T17:47:20.270167",
+      "parsed_at": "2026-12-22T22:06:47.953021",
       "raw": {},
       "raw_keys_order": [],
       "computed": {
@@ -610,5 +610,5 @@
       "sector": "Development Bank"
     }
   ],
-  "last_updated": "2026-12-16T17:47:20.468931"
+  "last_updated": "2026-12-22T22:06:48.148800"
 }

@@ -12,6 +12,10 @@ NCCB, JLI, RHPC, ...) still have a 2079-80 report and no price in the snapshot a
 so they were ranked on three-year-old numbers. The backtest and forward test are not
 affected: they build records from a real last trade at the signal date.
 
+It also refreshes the valuation before scoring (refresh_valuation): the P/E and P/B in the
+quarterly files were worked out by the source site at an older price, and for a few companies
+from a 12-month profit that contradicts the company's own reports.
+
 Kept outside tools/score_sector_leaders.py on purpose: that file is frozen by hash for
 the research paper (see FROZEN in tools/backtest_sector_leaders.py).
 
@@ -27,10 +31,14 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import eps_insights as EI  # noqa: E402
+import portfolio_common as pc  # noqa: E402
 import score_sector_leaders as SL  # noqa: E402
 
 # Q4 (annual) reports come out late, so one or two quarters behind is normal.
 MAX_QUARTERS_BEHIND = 2
+# The site's 12-month profit is replaced when it is further than this from the company's reports.
+PROFIT_TOLERANCE = 0.05
 
 _PERIOD = re.compile(r"^(\d{4})-\d{2}-Q([1-4])$")
 
@@ -56,6 +64,57 @@ def split_stale(recs, max_behind=MAX_QUARTERS_BEHIND):
         else:
             kept[s] = r
     return kept, stale
+
+
+def refresh_valuation(recs, quarterly_dir=None, fundamentals=None, price_fn=None):
+    """Recompute EPS, P/E, P/B and the Graham discount of live records, in place.
+
+    One price (the latest close, or a newer quote in fundamentals.json) and one EPS (net profit
+    of the last 12 months from the company's reports / shares) are used for all of them, so the
+    figures shown together agree. Without the reports needed for that, the stored EPS is kept.
+    ROE, ROA, net margin and growth are replaced only where the stored 12-month profit
+    contradicts the reports by more than PROFIT_TOLERANCE.
+    Never used by the backtest or the forward test, which build their own records."""
+    quarterly_dir = quarterly_dir or os.path.join(SL.DB, "quarterly")
+    if fundamentals is None:
+        fundamentals = SL.load_json(os.path.join(SL.DB, "fundamentals.json"), {}) or {}
+    price_fn = price_fn or (lambda sym, fund: pc._resolve_price_with_date(sym, fund)[0])
+    for sym, rec in recs.items():
+        fund = fundamentals.get(sym) or {}
+        doc = SL.load_json(os.path.join(quarterly_dir, f"{sym}.json"), {}) or {}
+        qs = sorted(doc.get("quarters") or [], key=lambda q: (q.get("fy", ""), q.get("quarter", 0)))
+        if qs:
+            _use_reported_profit(rec, qs, fund.get("sharesOutstanding"))
+        price = price_fn(sym, fund)
+        if not price:
+            continue
+        eps, bvps = rec.get("eps_ttm"), rec.get("bvps")
+        rec["ltp"] = price
+        rec["pe"], rec["pb"] = pc.valuation_ratios(eps, bvps, price)
+        graham = (22.5 * eps * bvps) ** 0.5 if (eps or 0) > 0 and (bvps or 0) > 0 else None
+        rec["graham_discount"] = graham / price - 1.0 if graham else None
+    return recs
+
+
+def _use_reported_profit(rec, qs, fund_shares):
+    last, index = qs[-1], EI.index_quarters(qs)
+    profit, eps = EI.ttm_profit(index, last), EI.ttm_eps_for(index, last, fund_shares)
+    if profit is None or eps is None:
+        return
+    rec["eps_ttm"] = round(eps, 2)
+    stored = SL.num((last.get("computed") or {}).get("net_profit_ttm"))
+    if stored is not None and abs(stored - profit) <= PROFIT_TOLERANCE * abs(profit):
+        return
+    raw = last.get("raw") or {}
+    revenue = SL.num((last.get("computed") or {}).get("revenue_ttm"))
+    for key, base in (("roe", SL.num(raw.get("Total Equity"))), ("roa", SL.num(raw.get("Total Assets"))), ("net_margin", revenue)):
+        if base and base > 0:
+            rec[key] = round(profit / base * 100.0, 2)
+    before = index.get((EI.prev_fy(last["fy"]), last["quarter"]))
+    old = EI.ttm_profit(index, before) if before else None
+    old_eps = EI.ttm_eps_for(index, before) if before else None
+    rec["profit_growth"] = round((profit - old) / old * 100.0, 2) if old and old > 0 else None
+    rec["eps_growth"] = round((eps - old_eps) / old_eps * 100.0, 2) if old_eps and old_eps > 0 else None
 
 
 def export(output_path=None, top_n=5, max_behind=MAX_QUARTERS_BEHIND):

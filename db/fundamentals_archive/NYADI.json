@@ -91,7 +91,7 @@
       "reported_quarter": "2083-84-Q1",
       "fiscal_year": "2083-84",
       "quarter": 1,
-      "ltp_at_capture": 314.0,
+      "ltp_at_capture": 316.0,
       "pe_ratio": -10.23,
       "pb_ratio": 4.95,
       "eps_ttm": -28.09,
@@ -105,7 +105,7 @@
       "week52_high": 458.5,
       "week52_low": 310.4,
       "trade_turnover": null,
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-22",
       "sector": "Hydropower",
       "name": "Nyadi hydropower limited",
       "net_margin_ttm": -12.81

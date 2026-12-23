@@ -46,14 +46,14 @@
       "name": "Sanima Bank Limited"
     },
     {
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-22",
       "reported_quarter": "2083-84-Q1",
       "fiscal_year": "2083-84",
       "quarter": 1,
       "sector": "Commercial Bank",
-      "ltp_at_capture": 407.2,
-      "pe_ratio": 13.94,
-      "pb_ratio": 2.19,
+      "ltp_at_capture": 408.4,
+      "pe_ratio": 14.0,
+      "pb_ratio": 2.2,
       "graham_number": 352.3,
       "discount_from_graham": -0.0977,
       "eps_reported": 29.73,

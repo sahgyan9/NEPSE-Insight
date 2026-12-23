@@ -8,7 +8,7 @@
       "fy": "2081-82",
       "quarter": 3,
       "quarter_label": "Q3 81-82",
-      "parsed_at": "2026-12-16T15:58:03.562015",
+      "parsed_at": "2026-12-22T20:19:14.972053",
       "raw": {},
       "raw_keys_order": [
         "Paid Up Capital",
@@ -110,7 +110,7 @@
       "fy": "2081-82",
       "quarter": 4,
       "quarter_label": "Q4 81-82",
-      "parsed_at": "2026-12-16T15:58:03.562006",
+      "parsed_at": "2026-12-22T20:19:14.972042",
       "raw": {
         "Paid Up Capital": 750000000.0,
         "Reserves and Surplus": 23125310.0,
@@ -237,7 +237,7 @@
       "fy": "2082-83",
       "quarter": 1,
       "quarter_label": "Q1 82-83",
-      "parsed_at": "2026-12-16T15:58:03.561994",
+      "parsed_at": "2026-12-22T20:19:14.972028",
       "raw": {
         "Paid Up Capital": 750000000.0,
         "Reserves and Surplus": 39839820.0,
@@ -368,7 +368,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T15:58:03.561983",
+      "parsed_at": "2026-12-22T20:19:14.972014",
       "raw": {
         "Paid Up Capital": 750000000.0,
         "Reserves and Surplus": 45318080.0,
@@ -499,7 +499,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T15:58:03.561971",
+      "parsed_at": "2026-12-22T20:19:14.972000",
       "raw": {
         "Paid Up Capital": 750000000.0,
         "Reserves and Surplus": 77970630.0,
@@ -636,7 +636,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T15:58:03.561954",
+      "parsed_at": "2026-12-22T20:19:14.971982",
       "raw": {
         "Paid Up Capital": 750000000.0,
         "Reserves and Surplus": 37123280.0,
@@ -773,7 +773,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T15:58:03.561932",
+      "parsed_at": "2026-12-22T20:19:14.971956",
       "raw": {
         "Paid Up Capital": 750000000.0,
         "Reserves and Surplus": 28355350.0,
@@ -905,5 +905,5 @@
       "sector": "Life Insurance"
     }
   ],
-  "last_updated": "2026-12-16T15:58:03.575431"
+  "last_updated": "2026-12-22T20:19:14.981444"
 }

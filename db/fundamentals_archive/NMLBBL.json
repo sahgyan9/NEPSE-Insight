@@ -67,14 +67,14 @@
       "name": "Nerude Mirmire Laghubitta Bittiya Sanstha Ltd."
     },
     {
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-22",
       "reported_quarter": "2083-84-Q1",
       "fiscal_year": "2083-84",
       "quarter": 1,
       "sector": "Microfinance",
-      "ltp_at_capture": 449.0,
-      "pe_ratio": -57.02,
-      "pb_ratio": 2.48,
+      "ltp_at_capture": 435.0,
+      "pe_ratio": -54.31,
+      "pb_ratio": 2.36,
       "graham_number": 212.76,
       "discount_from_graham": 1.3334,
       "eps_reported": -8.01,
@@ -92,7 +92,7 @@
       "promoter_holding": 51.49,
       "public_float": 48.51,
       "week52_high": 688.9,
-      "week52_low": 449.0,
+      "week52_low": 435.0,
       "sector_rankings": {
         "pe_vs_sector": 2,
         "pb_vs_sector": 1,

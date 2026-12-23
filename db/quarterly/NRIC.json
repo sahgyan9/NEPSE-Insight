@@ -8,7 +8,7 @@
       "fy": "2078-79",
       "quarter": 2,
       "quarter_label": "Q2 78-79",
-      "parsed_at": "2026-12-16T17:03:38.167002",
+      "parsed_at": "2026-12-22T21:24:14.538128",
       "raw": {
         "Paid Up Capital": 11650000000.0,
         "Reserves and Surplus": 4131931000.0,
@@ -111,7 +111,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T17:03:38.166808",
+      "parsed_at": "2026-12-22T21:24:14.538078",
       "raw": {
         "Paid Up Capital": 11650000000.0,
         "Reserves and Surplus": 4500952000.0,
@@ -214,7 +214,7 @@
       "fy": "2078-79",
       "quarter": 4,
       "quarter_label": "Q4 78-79",
-      "parsed_at": "2026-12-16T17:03:38.166621",
+      "parsed_at": "2026-12-22T21:24:14.538029",
       "raw": {
         "Paid Up Capital": 11650000000.0,
         "Reserves and Surplus": 6827873000.0,
@@ -316,7 +316,7 @@
       "fy": "2079-80",
       "quarter": 1,
       "quarter_label": "Q1 79-80",
-      "parsed_at": "2026-12-16T17:03:38.166430",
+      "parsed_at": "2026-12-22T21:24:14.537978",
       "raw": {
         "Paid Up Capital": 11650000000.0,
         "Reserves and Surplus": 6028162000.0,
@@ -419,7 +419,7 @@
       "fy": "2079-80",
       "quarter": 2,
       "quarter_label": "Q2 79-80",
-      "parsed_at": "2026-12-16T17:03:38.166241",
+      "parsed_at": "2026-12-22T21:24:14.537930",
       "raw": {
         "Paid Up Capital": 11650000000.0,
         "Reserves and Surplus": 6178692000.0,
@@ -546,7 +546,7 @@
       "fy": "2079-80",
       "quarter": 3,
       "quarter_label": "Q3 79-80",
-      "parsed_at": "2026-12-16T17:03:38.166047",
+      "parsed_at": "2026-12-22T21:24:14.537880",
       "raw": {
         "Paid Up Capital": 11650000000.0,
         "Reserves and Surplus": 5389081000.0,
@@ -673,7 +673,7 @@
       "fy": "2079-80",
       "quarter": 4,
       "quarter_label": "Q4 79-80",
-      "parsed_at": "2026-12-16T17:03:38.165856",
+      "parsed_at": "2026-12-22T21:24:14.537828",
       "raw": {
         "Paid Up Capital": 12813544000.0,
         "Reserves and Surplus": 4148101000.0,
@@ -799,7 +799,7 @@
       "fy": "2080-81",
       "quarter": 1,
       "quarter_label": "Q1 80-81",
-      "parsed_at": "2026-12-16T17:03:38.165662",
+      "parsed_at": "2026-12-22T21:24:14.537779",
       "raw": {
         "Paid Up Capital": 12813543750.0,
         "Reserves and Surplus": 4747556950.0,
@@ -921,7 +921,7 @@
       "fy": "2080-81",
       "quarter": 2,
       "quarter_label": "Q2 80-81",
-      "parsed_at": "2026-12-16T17:03:38.165476",
+      "parsed_at": "2026-12-22T21:24:14.537733",
       "raw": {
         "Paid Up Capital": 12813543750.0,
         "Reserves and Surplus": 4799706750.0,
@@ -1042,7 +1042,7 @@
       "fy": "2080-81",
       "quarter": 3,
       "quarter_label": "Q3 80-81",
-      "parsed_at": "2026-12-16T17:03:38.165293",
+      "parsed_at": "2026-12-22T21:24:14.537685",
       "raw": {
         "Paid Up Capital": 12813543750.0,
         "Reserves and Surplus": 5803920100.0,
@@ -1061,7 +1061,7 @@
         "Net Premium": 5154361170.0,
         "Net Claim Payment": 3637111540.0,
         "Number of Shares": 128135437.5,
-        "EPS Reported": 5.75,
+        "EPS Reported": 7.67,
         "Book Value Reported": 147.45,
         "ROE Reported": 3.9,
         "Solvency Ratio": 3.65
@@ -1090,13 +1090,13 @@
         "Solvency Ratio"
       ],
       "computed": {
-        "eps_ttm": 5.75,
+        "eps_ttm": 7.67,
         "bvps": 147.45,
         "roe_ttm": 3.9,
         "roa_ttm": null,
         "net_profit_ttm": 737016930.0,
         "revenue_ttm": 5154361170.0,
-        "graham_number": 138.12,
+        "graham_number": 159.52,
         "net_profit_till_qtr": 737016930.0,
         "revenue_till_qtr": 5154361170.0,
         "earnings_yield": null,
@@ -1132,7 +1132,7 @@
         "cfo_to_revenue": null
       },
       "yoy": {
-        "eps_ttm": 12.3,
+        "eps_ttm": 49.8,
         "bvps": -15.48,
         "net_profit_ttm": 23.61,
         "Paid Up Capital": 9.99,
@@ -1166,7 +1166,7 @@
       "fy": "2080-81",
       "quarter": 4,
       "quarter_label": "Q4 80-81",
-      "parsed_at": "2026-12-16T17:03:38.355177",
+      "parsed_at": "2026-12-22T21:24:14.693629",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": 5716059460.0,
@@ -1296,7 +1296,7 @@
       "fy": "2081-82",
       "quarter": 1,
       "quarter_label": "Q1 81-82",
-      "parsed_at": "2026-12-16T17:03:38.355162",
+      "parsed_at": "2026-12-22T21:24:14.693614",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": 5785566690.0,
@@ -1315,7 +1315,7 @@
         "Net Premium": 1774580800.0,
         "Net Claim Payment": 1361258010.0,
         "Number of Shares": 134221870.78,
-        "EPS Reported": 0.47,
+        "EPS Reported": 1.88,
         "Book Value Reported": 145.54,
         "ROE Reported": 0.32,
         "Solvency Ratio": 3.65
@@ -1426,7 +1426,7 @@
       "fy": "2081-82",
       "quarter": 2,
       "quarter_label": "Q2 81-82",
-      "parsed_at": "2026-12-16T17:03:38.355148",
+      "parsed_at": "2026-12-22T21:24:14.693600",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": 6220787520.0,
@@ -1557,7 +1557,7 @@
       "fy": "2081-82",
       "quarter": 3,
       "quarter_label": "Q3 81-82",
-      "parsed_at": "2026-12-16T17:03:38.355134",
+      "parsed_at": "2026-12-22T21:24:14.693586",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": 1540618060.0,
@@ -1669,7 +1669,7 @@
         "Net Premium": 38.13,
         "Net Claim Payment": 42.39,
         "Number of Shares": 4.75,
-        "EPS Reported": -5.22,
+        "EPS Reported": -28.94,
         "Book Value Reported": 1.15,
         "ROE Reported": -6.41,
         "Solvency Ratio": 0.0,
@@ -1691,7 +1691,7 @@
       "fy": "2081-82",
       "quarter": 4,
       "quarter_label": "Q4 81-82",
-      "parsed_at": "2026-12-16T17:03:38.355119",
+      "parsed_at": "2026-12-22T21:24:14.693571",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": 6677688840.0,
@@ -1825,7 +1825,7 @@
       "fy": "2082-83",
       "quarter": 1,
       "quarter_label": "Q1 82-83",
-      "parsed_at": "2026-12-16T17:03:38.355103",
+      "parsed_at": "2026-12-22T21:24:14.693555",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": -768717070.0,
@@ -1919,7 +1919,7 @@
         "cfo_to_revenue": null
       },
       "yoy": {
-        "eps_ttm": -49948.94,
+        "eps_ttm": -12562.23,
         "bvps": -35.23,
         "net_profit_ttm": -12520.2,
         "Paid Up Capital": 0.0,
@@ -1937,7 +1937,7 @@
         "Net Premium": -6.88,
         "Net Claim Payment": 561.38,
         "Number of Shares": 0.0,
-        "EPS Reported": -49948.94,
+        "EPS Reported": -12562.23,
         "Book Value Reported": -35.23,
         "ROE Reported": -77762.5,
         "Solvency Ratio": 0.0,
@@ -1958,7 +1958,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T17:03:38.355091",
+      "parsed_at": "2026-12-22T21:24:14.693542",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": -918735940.0,
@@ -2091,7 +2091,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T17:03:38.355072",
+      "parsed_at": "2026-12-22T21:24:14.693523",
       "raw": {
         "Paid Up Capital": 13422187080.0,
         "Reserves and Surplus": 807460370.0,
@@ -2110,7 +2110,7 @@
         "Net Premium": 5837519930.0,
         "Net Claim Payment": 10834502190.0,
         "Number of Shares": 134221870.78,
-        "EPS Reported": -43.51,
+        "EPS Reported": -58.01,
         "Book Value Reported": 109.2,
         "ROE Reported": -39.85,
         "Solvency Ratio": 3.65,
@@ -2191,7 +2191,7 @@
         "cfo_to_revenue": null
       },
       "yoy": {
-        "eps_ttm": -898.35,
+        "eps_ttm": -1164.4,
         "bvps": -26.79,
         "net_profit_ttm": -1165.28,
         "Paid Up Capital": 0.0,
@@ -2209,7 +2209,7 @@
         "Net Premium": -18.01,
         "Net Claim Payment": 109.21,
         "Number of Shares": 0.0,
-        "EPS Reported": -898.35,
+        "EPS Reported": -1164.4,
         "Book Value Reported": -26.79,
         "ROE Reported": -1191.78,
         "Solvency Ratio": 0.0,
@@ -2226,5 +2226,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-16T17:03:40.050332"
+  "last_updated": "2026-12-22T21:24:17.721004"
 }

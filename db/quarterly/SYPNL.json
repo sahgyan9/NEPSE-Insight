@@ -8,7 +8,7 @@
       "fy": "2082-83",
       "quarter": 2,
       "quarter_label": "Q2 82-83",
-      "parsed_at": "2026-12-16T17:45:23.394921",
+      "parsed_at": "2026-12-22T22:04:55.742096",
       "raw": {
         "Paid Up Capital": 1308137100.0,
         "Reserve and Surplus": 126134360.0,
@@ -116,7 +116,7 @@
       "fy": "2082-83",
       "quarter": 3,
       "quarter_label": "Q3 82-83",
-      "parsed_at": "2026-12-16T17:45:23.394911",
+      "parsed_at": "2026-12-22T22:04:55.742085",
       "raw": {
         "Paid Up Capital": 1308136100.0,
         "Reserve and Surplus": 116896180.0,
@@ -227,7 +227,7 @@
       "fy": "2082-83",
       "quarter": 4,
       "quarter_label": "Q4 82-83",
-      "parsed_at": "2026-12-16T17:45:23.394899",
+      "parsed_at": "2026-12-22T22:04:55.742073",
       "raw": {
         "Paid Up Capital": 1308136100.0,
         "Reserve and Surplus": 154148240.0,
@@ -338,7 +338,7 @@
       "fy": "2083-84",
       "quarter": 1,
       "quarter_label": "Q1 83-84",
-      "parsed_at": "2026-12-16T17:45:23.394882",
+      "parsed_at": "2026-12-22T22:04:55.742053",
       "raw": {
         "Paid Up Capital": 1308137100.0,
         "Reserve and Surplus": 173724500.0,
@@ -438,5 +438,5 @@
       "sector": "Manufacturing"
     }
   ],
-  "last_updated": "2026-12-16T17:45:23.406127"
+  "last_updated": "2026-12-22T22:04:55.749654"
 }

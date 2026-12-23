@@ -46,14 +46,14 @@
       "name": "First Micro Finance Laghubitta Bittiya Sanstha Limited"
     },
     {
-      "captured_at": "2026-12-16",
+      "captured_at": "2026-12-22",
       "reported_quarter": "2083-84-Q1",
       "fiscal_year": "2083-84",
       "quarter": 1,
       "sector": "Microfinance",
-      "ltp_at_capture": 628.0,
-      "pe_ratio": 119.68,
-      "pb_ratio": 4.54,
+      "ltp_at_capture": 619.2,
+      "pe_ratio": 117.05,
+      "pb_ratio": 4.44,
       "graham_number": 128.85,
       "discount_from_graham": 2.4612,
       "eps_reported": 5.29,
@@ -71,7 +71,7 @@
       "promoter_holding": 51.0,
       "public_float": 49.0,
       "week52_high": 973.0,
-      "week52_low": 628.0,
+      "week52_low": 619.2,
       "sector_rankings": {
         "pe_vs_sector": 2,
         "pb_vs_sector": 2,

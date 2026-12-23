@@ -225,6 +225,7 @@ def _matching_book_closure_warnings(
                 "bookCloseDateBS": fields.get("book_close_date_bs"),
                 "lastBuyDate": fields.get("last_buy_date"),
                 "purpose": fields.get("purpose"),
+                "fiscalYear": fields.get("fiscal_year"),
                 "headline": raw_headline,
                 "link": ev.get("link"),
             })
@@ -384,6 +385,7 @@ def tool_get_sector_leaders(args: dict) -> dict:
         kept, stale = recs, {}
     else:
         kept, stale = _run_silent(LSL.split_stale, recs, LSL.MAX_QUARTERS_BEHIND)
+    LSL.refresh_valuation(kept)
 
     results, leaders, excluded = _run_silent(SL.score_universe, kept, top_n)
 
@@ -421,6 +423,20 @@ def tool_get_sector_leaders(args: dict) -> dict:
     }
 
 
+def _with_news_book_closure(row: dict, symbol: str, company_name: str | None, events: list[dict]) -> dict:
+    """Fill a missing book closure date from a dividend notice for the same fiscal year."""
+    if _parse_any_date(row.get("bookClosureDateAD")):
+        return row
+    digits = re.findall(r"\d+", str(row.get("fiscalYear") or ""))
+    for w in _matching_book_closure_warnings(symbol, company_name, events, lookback_days=400):
+        fy = re.findall(r"\d+", str(w.get("fiscalYear") or ""))
+        same_fy = len(fy) == 2 and len(digits) == 2 and fy[0][-3:] == digits[0][-3:]
+        if w.get("purpose") == "dividend" and same_fy and _parse_any_date(w.get("bookCloseDateAD")):
+            return {**row, "bookClosureDateAD": w["bookCloseDateAD"], "bookClosureDateBS": w.get("bookCloseDateBS") or "",
+                    "bookClosureSource": "news"}
+    return row
+
+
 def _enrich_dividend_row(
     row: dict,
     price: float | None,
@@ -446,10 +462,9 @@ def _enrich_dividend_row(
 
     bc_date = _parse_any_date(row.get("bookClosureDateAD"))
     raw_status = str(row.get("status", "")).strip()
-    if raw_status.lower() == "closed" and (bc_date is None or bc_date < today):
-        is_open = False
-    else:
-        is_open = (bc_date is None) or (bc_date >= today) or (raw_status in ("0", "-1"))
+    # A passed book closure means the dividend can no longer be bought, whatever the source's
+    # status says: HamroShare leaves 0 or -1 for weeks after the date (API, NMB in Nov 2026).
+    is_open = bc_date >= today if bc_date is not None else raw_status.lower() != "closed"
 
     enriched = dict(row)
     enriched.update({
@@ -563,6 +578,7 @@ def _build_company_profile(
         latest_div = None
         if raw_divs:
             picked = next((d for d in raw_divs if d.get("fiscalYear") == DEFAULT_ACTIVE_FY), raw_divs[0])
+            picked = _with_news_book_closure(picked, symbol, company_name, events)
             latest_div, _ = _enrich_dividend_row(picked, eff_price, eff_price_date, eff_price_source, today=today)
         return {
             "symbol": symbol,
@@ -703,8 +719,10 @@ def tool_get_dividends(args: dict) -> dict:
             continue
 
         price, price_date, price_source = _freshest_price(sym, fundamentals=fundamentals)
+        company_name = entry.get("companyName") or (fundamentals.get(sym) or {}).get("companyName")
         enriched_divs = []
         for d in divs:
+            d = _with_news_book_closure(d, sym, company_name, events)
             enriched, is_open = _enrich_dividend_row(d, price, price_date, price_source, today=today)
             if status_filter == "open" and not is_open:
                 continue
@@ -715,7 +733,6 @@ def tool_get_dividends(args: dict) -> dict:
         if not enriched_divs:
             continue
 
-        company_name = entry.get("companyName") or (fundamentals.get(sym) or {}).get("companyName")
         bc_warnings = _matching_book_closure_warnings(sym, company_name, events, today=today)
         results.append({
             "symbol": sym,
@@ -941,10 +958,11 @@ def tool_simulate_deployment(args: dict) -> dict:
         div_entry = div_db.get(sym) or {}
         fy_divs = [d for d in (div_entry.get("dividends") or []) if d.get("fiscalYear") == DEFAULT_ACTIVE_FY]
         fy082_083_div = None
-        if fy_divs:
-            fy082_083_div, _ = _enrich_dividend_row(fy_divs[0], price, c["priceDate"], c["priceSource"], today=today)
-
         company_name = (fundamentals.get(sym) or {}).get("companyName") or div_entry.get("companyName")
+        if fy_divs:
+            row = _with_news_book_closure(fy_divs[0], sym, company_name, events)
+            fy082_083_div, _ = _enrich_dividend_row(row, price, c["priceDate"], c["priceSource"], today=today)
+
         bc_warnings = _matching_book_closure_warnings(sym, company_name, events, today=today)
         bc_warning = None
         if bc_warnings:

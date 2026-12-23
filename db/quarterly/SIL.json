@@ -8,7 +8,7 @@
       "fy": "2068-69",
       "quarter": 4,
       "quarter_label": "Q4 68-69",
-      "parsed_at": "2026-12-16T17:34:30.341145",
+      "parsed_at": "2026-12-22T21:54:18.534797",
       "raw": {
         "EPS(Rs.)": 40.1
       },
@@ -64,7 +64,7 @@
       "fy": "2069-70",
       "quarter": 4,
       "quarter_label": "Q4 69-70",
-      "parsed_at": "2026-12-16T17:34:30.341121",
+      "parsed_at": "2026-12-22T21:54:18.534776",
       "raw": {
         "EPS(Rs.)": 32.41
       },
@@ -120,7 +120,7 @@
       "fy": "2078-79",
       "quarter": 2,
       "quarter_label": "Q2 78-79",
-      "parsed_at": "2026-12-16T17:34:30.341096",
+      "parsed_at": "2026-12-22T21:54:18.534756",
       "raw": {
         "Paid Up Capital": 1120000000.0,
         "Reserves and Surplus": 406446000.0,
@@ -230,7 +230,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T17:34:30.340884",
+      "parsed_at": "2026-12-22T21:54:18.534566",
       "raw": {
         "Paid Up Capital": 1288000000.0,
         "Reserves and Surplus": 253938000.0,
@@ -340,7 +340,7 @@
       "fy": "2078-79",
       "quarter": 4,
       "quarter_label": "Q4 78-79",
-      "parsed_at": "2026-12-16T17:34:30.340661",
+      "parsed_at": "2026-12-22T21:54:18.534381",
       "raw": {
         "Paid Up Capital": 1288000000.0,
         "Reserves and Surplus": 312617000.0,
@@ -453,7 +453,7 @@
       "fy": "2079-80",
       "quarter": 1,
       "quarter_label": "Q1 79-80",
-      "parsed_at": "2026-12-16T17:34:30.340439",
+      "parsed_at": "2026-12-22T21:54:18.534194",
       "raw": {
         "Paid Up Capital": 1288000000.0,
         "Reserves and Surplus": 242732000.0,
@@ -566,7 +566,7 @@
       "fy": "2079-80",
       "quarter": 2,
       "quarter_label": "Q2 79-80",
-      "parsed_at": "2026-12-16T17:34:30.340197",
+      "parsed_at": "2026-12-22T21:54:18.533986",
       "raw": {
         "Paid Up Capital": 1403920000.0,
         "Reserves and Surplus": 281431000.0,
@@ -701,5 +701,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-16T17:34:30.555884"
+  "last_updated": "2026-12-22T21:54:18.724875"
 }

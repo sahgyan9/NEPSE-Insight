@@ -56,7 +56,7 @@ def _assert_no_nan(obj):
             _assert_no_nan(v)
 
 
-def test_build_recommendations_budget_10k_shape_and_sanima():
+def test_build_recommendations_budget_10k_shape_and_consistent_figures():
     res = TR.build_recommendations(budget=10000.0, limit=15, today=date(2026, 11, 26))
     assert REQUIRED_TOP_KEYS.issubset(res.keys())
     assert REQUIRED_PORTFOLIO_KEYS.issubset(res["portfolio"].keys())
@@ -81,11 +81,11 @@ def test_build_recommendations_budget_10k_shape_and_sanima():
         if sh > 0:
             assert c["deployment"]["totalCash"] <= 10000.0
 
-    by_sym = {c["symbol"]: c for c in res["candidates"]}
-    assert "SANIMA" in by_sym
-    assert by_sym["SANIMA"]["verdict"] == "BUY"
-    assert by_sym["SANIMA"]["verdictLabel"] == "Core Pick"
-    assert by_sym["SANIMA"]["deployment"]["shares"] >= 10
+    # No company is expected by name: the ranking follows the data. (Until 2026-12-22 this test
+    # expected SANIMA, whose rank rested on a wrong 12-month profit from the source site.)
+    for c in res["candidates"]:
+        if c["verdict"] == "BUY":
+            assert c["peTtm"] is not None and c["peTtm"] > 0
 
     rejected_syms = {r["symbol"]: r for r in res["rejectedSample"]}
     assert "SHL" in rejected_syms
@@ -237,13 +237,15 @@ def test_recommendation_history_price_enrichment_and_flask_endpoint(tmp_path, mo
     monkeypatch.setattr(TR, "RECOMMENDATION_HISTORY_PATH", hist_path)
 
     payload_yday = TR.build_recommendations(budget=10000.0, limit=5, today=date(2026, 11, 25))
-    # Perturb historical SANIMA price so priceChangePct is deterministic and non-zero
+    # Perturb the historical price of one ordered candidate so priceChangePct is deterministic and non-zero
+    ordered = {o["symbol"] for dp in payload_yday["deployments"] for o in dp["orders"]}
+    picked = next(c["symbol"] for c in payload_yday["candidates"] if c["symbol"] in ordered)
     for c in payload_yday["candidates"]:
-        if c["symbol"] == "SANIMA":
+        if c["symbol"] == picked:
             c["price"] = 200.0
     for dp in payload_yday["deployments"]:
         for o in dp["orders"]:
-            if o["symbol"] == "SANIMA":
+            if o["symbol"] == picked:
                 o["refPrice"] = 200.0
 
     TR.save_recommendation_snapshot(payload_yday, history_path=hist_path)
@@ -262,19 +264,19 @@ def test_recommendation_history_price_enrichment_and_flask_endpoint(tmp_path, mo
     snap = data["snapshots"][0]
     assert snap["date"] == "2026-11-25"
 
-    sanima_cand = next((c for c in snap["candidates"] if c["symbol"] == "SANIMA"), None)
-    assert sanima_cand is not None
-    assert sanima_cand["priceNow"] is not None and sanima_cand["priceNow"] > 0
-    assert sanima_cand["priceNowDate"] is not None
-    expected_pct = round((sanima_cand["priceNow"] / 200.0 - 1.0) * 100.0, 2)
-    assert sanima_cand["priceChangePct"] == expected_pct
+    picked_cand = next((c for c in snap["candidates"] if c["symbol"] == picked), None)
+    assert picked_cand is not None
+    assert picked_cand["priceNow"] is not None and picked_cand["priceNow"] > 0
+    assert picked_cand["priceNowDate"] is not None
+    expected_pct = round((picked_cand["priceNow"] / 200.0 - 1.0) * 100.0, 2)
+    assert picked_cand["priceChangePct"] == expected_pct
 
-    sanima_orders = [
-        o for dp in snap["deployments"] for o in dp["orders"] if o["symbol"] == "SANIMA"
+    picked_orders = [
+        o for dp in snap["deployments"] for o in dp["orders"] if o["symbol"] == picked
     ]
-    assert sanima_orders
-    for o in sanima_orders:
-        assert o["priceNow"] == sanima_cand["priceNow"]
+    assert picked_orders
+    for o in picked_orders:
+        assert o["priceNow"] == picked_cand["priceNow"]
         assert o["priceChangePct"] == expected_pct
 
     # Limit clamping on /api/recommendations/history (limit=0 -> 1, limit=500 -> <=90)

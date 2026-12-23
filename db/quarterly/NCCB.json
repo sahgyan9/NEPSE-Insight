@@ -8,7 +8,7 @@
       "fy": "2068-69",
       "quarter": 4,
       "quarter_label": "Q4 68-69",
-      "parsed_at": "2026-12-16T16:49:25.827000",
+      "parsed_at": "2026-12-22T21:09:46.775590",
       "raw": {
         "EPS(Rs.)": 12.69
       },
@@ -64,7 +64,7 @@
       "fy": "2069-70",
       "quarter": 4,
       "quarter_label": "Q4 69-70",
-      "parsed_at": "2026-12-16T16:49:25.826994",
+      "parsed_at": "2026-12-22T21:09:46.775584",
       "raw": {
         "EPS(Rs.)": 24.14
       },
@@ -120,7 +120,7 @@
       "fy": "2078-79",
       "quarter": 1,
       "quarter_label": "Q1 78-79",
-      "parsed_at": "2026-12-16T16:49:25.826987",
+      "parsed_at": "2026-12-22T21:09:46.775577",
       "raw": {
         "Paid Up Capital": 10314516680.0,
         "Retained Earnings": 932761100.0,
@@ -233,7 +233,7 @@
       "fy": "2078-79",
       "quarter": 2,
       "quarter_label": "Q2 78-79",
-      "parsed_at": "2026-12-16T16:49:25.826926",
+      "parsed_at": "2026-12-22T21:09:46.775519",
       "raw": {
         "Paid Up Capital": 11139678010.0,
         "Retained Earnings": 444916650.0,
@@ -346,7 +346,7 @@
       "fy": "2078-79",
       "quarter": 3,
       "quarter_label": "Q3 78-79",
-      "parsed_at": "2026-12-16T16:49:25.826868",
+      "parsed_at": "2026-12-22T21:09:46.775457",
       "raw": {
         "Paid Up Capital": 11139678010.0,
         "Retained Earnings": 977155110.0,
@@ -462,7 +462,7 @@
       "fy": "2078-79",
       "quarter": 4,
       "quarter_label": "Q4 78-79",
-      "parsed_at": "2026-12-16T16:49:25.826810",
+      "parsed_at": "2026-12-22T21:09:46.775398",
       "raw": {
         "Paid Up Capital": 11139678010.0,
         "Retained Earnings": 1474287270.0,
@@ -578,7 +578,7 @@
       "fy": "2079-80",
       "quarter": 1,
       "quarter_label": "Q1 79-80",
-      "parsed_at": "2026-12-16T16:49:25.826744",
+      "parsed_at": "2026-12-22T21:09:46.775332",
       "raw": {
         "Paid Up Capital": 11139678010.0,
         "Retained Earnings": 1007810500.0,
@@ -717,5 +717,5 @@
       }
     }
   ],
-  "last_updated": "2026-12-16T16:49:26.031890"
+  "last_updated": "2026-12-22T21:09:46.980443"
 }
